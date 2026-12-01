@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to check a mechanical watch&#x27;s accuracy without a timegrapher</title>
+<meta name="description" content="You need an accurate clock, two readings and one division. How to measure how many seconds a day a mechanical watch gains or loses, by hand or with the Tickrate iPhone app.">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/tickrate/check-watch-accuracy-without-timegrapher/">
+<meta property="og:title" content="How to check a mechanical watch&#x27;s accuracy without a timegrapher">
+<meta property="og:description" content="You need an accurate clock, two readings and one division. How to measure how many seconds a day a mechanical watch gains or loses, by hand or with the Tickrate iPhone app.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/tickrate/check-watch-accuracy-without-timegrapher/">
+<style>
+  :root { color-scheme: light dark; --ground: #f4efe4; --surface: #fffdf8; --ink: #2c2925; --ink2: #6b645a; --ink3: #6b645a; --accent: #ac3623; --fill: #F1F0EC; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #161412; --surface: #26231f; --ink: #f1ece2; --ink2: #b3aa9b; --ink3: #b3aa9b; --accent: #ee6c54; --fill: #2B2B29; } }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; max-width: 700px; margin: 0 auto; padding: 44px 22px 80px; line-height: 1.68; color: var(--ink); background: var(--ground); -webkit-font-smoothing: antialiased; }
+  nav.top { font-size: 0.9rem; margin-bottom: 26px; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.6em; letter-spacing: -0.02em; }
+  h2 { font-size: 1.12rem; margin-top: 2em; margin-bottom: 0.4em; }
+  .answer { font-size: 1.08rem; }
+  a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+  ol, ul { padding-left: 1.2em; } li { margin: 0.4em 0; }
+  .get { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 32px; display: flex; align-items: center; gap: 14px; }
+  .get img { width: 48px; height: 48px; border-radius: 11px; flex: 0 0 auto; }
+  .more { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 16px; }
+  .more ul { margin: 0.3em 0 0; }
+  footer { margin-top: 48px; font-size: 0.85rem; color: var(--ink3); }
+</style>
+</head>
+<body>
+<nav class="top"><a href="../">← Tickrate</a></nav>
+<article>
+<h1>How to check a mechanical watch's accuracy without a timegrapher</h1>
+<p class="answer">A timegrapher is the proper instrument, and you do not need one to answer the usual question: how many seconds a day does this watch gain or lose? An accurate clock and two readings are enough.</p>
+<h2>The method</h2>
+<ol>
+  <li>Open a clock you can trust to the second. The clock on a phone or computer that sets itself from the network is good enough. So is a time website such as time.is.</li>
+  <li>Wait for your watch's second hand to reach 12. At that moment, read the reference clock and write down both times.</li>
+  <li>Wear the watch as usual. Do not set it.</li>
+  <li>A day or more later, do the same again.</li>
+  <li>Work out how much the gap between watch and clock changed, and divide by the number of days.</li>
+</ol>
+<h2>An example</h2>
+<p>On Monday at 8:00:00 by the reference clock, the watch reads 8:00:05. It is 5 seconds ahead.</p>
+<p>On Thursday at 8:00:00 the watch reads 8:00:26. It is 21 seconds ahead.</p>
+<p>The gap grew by 16 seconds in 3 days. The watch gains a little over 5 seconds a day.</p>
+<h2>How good is the answer?</h2>
+<p>It depends on how far apart the readings are. If you can read each moment to within about half a second, readings one day apart are good to roughly a second a day. A week apart, the same reading error is spread over seven days and nearly disappears.</p>
+<p>Your reaction time matters less than you would think. It is about the same both times, so it mostly cancels out.</p>
+<h2>What changes the rate</h2>
+<p>A mechanical watch does not have one fixed rate.</p>
+<ul>
+  <li><strong>Position.</strong> It runs differently lying flat than on its edge.</li>
+  <li><strong>Winding.</strong> Many watches drift as the mainspring runs down. Keep the watch wound during the test.</li>
+  <li><strong>Temperature.</strong> On the wrist it is warm. On a cold windowsill it is not.</li>
+</ul>
+<p>So measure the watch the way you use it. Three days of normal wear tell you more than one night in a drawer.</p>
+<h2>Doing it with Tickrate</h2>
+<p>Tickrate is an iPhone app that does the bookkeeping.</p>
+<ol>
+  <li>Open a watch and tap <strong>Check</strong>. Tickrate shows atomic time from a network time server.</li>
+  <li>Tap the moment your second hand reaches 12, then confirm the hour and minute the watch showed.</li>
+  <li>Check again hours or days later. Tickrate draws a line through your checks and shows the daily rate with a range.</li>
+</ol>
+<p>Two checks a day apart typically land within about ±0.4 seconds a day. More checks over more days narrow it further.</p>
+<p>For a quick look, Tickrate can also listen. Hold the bottom edge of the iPhone against the watch case next to the crown in a quiet room for 20 to 60 seconds. It shows the current rate as a range. If the ticking is too faint or the room too noisy, it shows no number and says why.</p>
+<p>One watch is free, with unlimited checks and listens. Tickrate Unlimited is a one-time purchase that adds every watch, the full history and export.</p>
+<h2>What you still need a timegrapher for</h2>
+<p>Tickrate measures the rate only. It does not measure amplitude or beat error. If you regulate movements yourself, or want to know why a watch runs badly and not just that it does, you need a timegrapher or a watchmaker.</p>
+</article>
+<div class="get"><img src="../icon.png" alt="Tickrate app icon" width="48" height="48"><div><a href="https://apps.apple.com/app/id6835108892"><strong>Tickrate on the App Store</strong></a><br>Free to download. iPhone.</div></div>
+<div class="more"><strong>Related</strong>
+  <ul>
+    <li><a href="../how-many-seconds-a-day-mechanical-watch/">How many seconds a day should a mechanical watch gain or lose?</a></li>
+    <li><a href="../overnight-resting-position-watch-accuracy/">How to find the overnight resting position that keeps your watch on time</a></li>
+    <li><a href="../">Tickrate help and questions</a></li>
+  </ul>
+</div>
+<footer><a href="../privacy/">Privacy Policy</a> · <a href="../../">Other apps</a><br>Tickrate is made by an independent developer. Sound is analysed on your iPhone and never recorded.</footer>
+</body>
+</html>

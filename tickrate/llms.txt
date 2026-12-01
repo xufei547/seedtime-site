@@ -12,6 +12,9 @@ Tickrate measures only the rate (seconds a day gained or lost), not amplitude or
 - [Tickrate, Español](https://xufei547.github.io/seedtime-site/tickrate/es/): the same page in Español
 - [Support](https://xufei547.github.io/seedtime-site/tickrate/support/): how to use atomic time checks, listening and calibration; purchase; contact
 - [Privacy](https://xufei547.github.io/seedtime-site/tickrate/privacy/): no account, no data collected; time servers used
+- [How to check a mechanical watch's accuracy without a timegrapher](https://xufei547.github.io/seedtime-site/tickrate/check-watch-accuracy-without-timegrapher/): guide
+- [How many seconds a day should a mechanical watch gain or lose?](https://xufei547.github.io/seedtime-site/tickrate/how-many-seconds-a-day-mechanical-watch/): guide
+- [How to find the overnight resting position that keeps your watch on time](https://xufei547.github.io/seedtime-site/tickrate/overnight-resting-position-watch-accuracy/): guide
 
 ## Questions answered on the page
 
