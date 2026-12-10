@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Printfit — Privacy Policy</title>
-<meta name="description" content="Printfit collects nothing. Photo layout and PDF export run on your device.">
+<meta name="description" content="Printfit has no account and no tracking. Photo layout and PDF export run on your device. One optional, anonymous question is the only thing it ever sends.">
 <style>
   :root {
     color-scheme: light dark;
@@ -35,37 +35,51 @@
 <body>
 
 <h1>Printfit — Privacy Policy</h1>
-<p class="updated">Updated September 21, 2026</p>
+<p class="updated">Updated December 2026</p>
 
 <div class="intro">
-Printfit collects nothing about you. There is no account, no sign-in and no analytics.
-Your photos are laid out and turned into a PDF on your device.
+Your photos are laid out and turned into a PDF on your device, and they stay there. There is no account, no sign-in, no ads and no tracking.
+From version 1.6, Printfit asks one optional question, once. If you answer, the answer is sent without your name. If you skip it, Printfit sends nothing.
 </div>
 
 <h2>What we collect</h2>
-<p>Nothing. No account, no email address, no advertising or device identifiers, no usage statistics, no crash reporting of our own.</p>
+<p>One thing, and only if you answer it. On the page that appears after an export, Printfit 1.6 and later asks <em>What is this print for?</em> You can tap an answer or close the question. Once you do either, it never comes back.</p>
+<p>If you tap an answer, Printfit sends one record with:</p>
+<ul>
+  <li>the answer you tapped (for example “Frame or album”);</li>
+  <li>up to 80 characters you typed, only if you chose “Something else” and wrote something;</li>
+  <li>how many sheets and how many prints were in that export;</li>
+  <li>whether you had bought Printfit Full;</li>
+  <li>the app version, and your device's region setting (such as “US”), which is not your location.</li>
+</ul>
+<p>If you answered and later buy Printfit Full, Printfit sends one more record with the same kind of details, so we can see which uses people pay for. It does not ask again before sending that one.</p>
+<p>The record has no name, no email address, no advertising or device identifier, and no photo, file name or layout. We use it only to decide what to build next.</p>
+<p>If you close the question without answering, nothing is sent, then or later. Printfit collects nothing else: no usage statistics beyond the above, and no crash reporting of our own.</p>
+
+<h2>Where the answer is kept</h2>
+<p>Answers are stored in Apple's CloudKit, in a database that belongs to Printfit. We run no server of our own. When CloudKit saves a record it attaches an identifier that Apple generates for your iCloud account in this one app. It does not show us your Apple Account, name or email address, and we do not use it. If your device is not signed in to iCloud, the answer cannot be saved; it waits on your device and Printfit tries again when it next opens.</p>
 
 <h2>Your photos</h2>
 <p>You pick photos through Apple's own photo picker, so Printfit only ever receives the images you select — it is not granted access to your library. The photos you import, and the layout you build, are stored on your device in the app's own storage. We never receive them.</p>
 <p>Photos leave your device only when you choose to send them somewhere: when you share a PDF, open the system print dialog, or save a PDF to Files. Where it goes then is decided by you and by the service or printer you pick. Your device's own iCloud or backup settings also apply, as they do for any app.</p>
 
 <h2>Network use</h2>
-<p>Laying out photos and creating the PDF need no network connection and work offline. The only network traffic Printfit causes is Apple's own StoreKit, used to offer the in-app purchase and to check whether you already own it.</p>
+<p>Laying out photos and creating the PDF need no network connection and work offline. Printfit uses the network for two things: Apple's own StoreKit, to offer the in-app purchase and check whether you already own it, and Apple's CloudKit, to save your answer to the one question above if you gave one.</p>
 
 <h2>Purchases</h2>
-<p>The one-time purchase <strong>Printfit Full</strong> is handled entirely by Apple through the App Store. We never see your name, payment details or Apple Account. Printfit only asks StoreKit on your device whether an unrevoked purchase exists, and unlocks accordingly. We keep no purchase records and run no server of our own.</p>
+<p>The one-time purchase <strong>Printfit Full</strong> is handled entirely by Apple through the App Store. We never see your name, payment details or Apple Account. Printfit only asks StoreKit on your device whether an unrevoked purchase exists, and unlocks accordingly. We keep no purchase records and run no server of our own. The only trace of a purchase we ever receive is the yes-or-no in the record described above, and only if you answered the question.</p>
 
 <h2>Third parties</h2>
-<p>No advertising, analytics, attribution or tracking SDKs are included in the app.</p>
+<p>No advertising, analytics, attribution or tracking SDKs are included in the app. Answers to the question are stored with Apple (CloudKit) and are not shared with anyone else.</p>
 
 <h2>Children</h2>
-<p>Printfit is rated 4+ and does not collect data from anyone, including children.</p>
+<p>Printfit is rated 4+. It does not ask for age and treats everyone the same: nothing is sent unless the question above is answered.</p>
 
 <h2>Your rights</h2>
-<p>Because we hold no data about you, there is nothing for us to export, correct or delete. Deleting the app removes the photos and layout it stored on your device. Purchases can be restored through Apple at any time.</p>
+<p>We hold no account for you and cannot tell which answer is yours, so we cannot look one up from a name or email address. Deleting the app removes the photos and layout it stored on your device. Purchases can be restored through Apple at any time.</p>
 
 <h2>Changes</h2>
-<p>If a future version adds anything that sends data off your device, this page will be updated before that version ships, and the app will ask you first.</p>
+<p>Version 1.6 added the question described above; this page was updated before it shipped. If a future version sends anything else off your device, this page will be updated before that version ships.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="mailto:xufei547@gmail.com">xufei547@gmail.com</a></p>
