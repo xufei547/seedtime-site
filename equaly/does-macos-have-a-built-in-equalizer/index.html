@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does macOS have a built-in equalizer for all sound?</title>
+<meta name="description" content="macOS has an equalizer inside the Music app only. Here is where it is, what it does not cover, and what the options are for equalizing everything else.">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/equaly/does-macos-have-a-built-in-equalizer/">
+<meta property="og:title" content="Does macOS have a built-in equalizer for all sound?">
+<meta property="og:description" content="macOS has an equalizer inside the Music app only. Here is where it is, what it does not cover, and what the options are for equalizing everything else.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/equaly/does-macos-have-a-built-in-equalizer/">
+<style>
+  :root { color-scheme: light dark; --ground: #ECEAE5; --surface: #FFFFFF; --ink: #1B1A18; --ink2: #6A6864; --ink3: #7A7874; --accent: #2F55D4; --fill: #F1F0EC; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #141413; --surface: #1F1F1E; --ink: #F2F0EA; --ink2: #A8A59E; --ink3: #8C8983; --accent: #7A94FF; --fill: #2B2B29; } }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; max-width: 700px; margin: 0 auto; padding: 44px 22px 80px; line-height: 1.68; color: var(--ink); background: var(--ground); -webkit-font-smoothing: antialiased; }
+  nav.top { font-size: 0.9rem; margin-bottom: 26px; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.6em; letter-spacing: -0.02em; }
+  h2 { font-size: 1.12rem; margin-top: 2em; margin-bottom: 0.4em; }
+  .answer { font-size: 1.08rem; }
+  a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+  ol, ul { padding-left: 1.2em; } li { margin: 0.4em 0; }
+  .get { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 32px; display: flex; align-items: center; gap: 14px; }
+  .get img { width: 48px; height: 48px; border-radius: 11px; flex: 0 0 auto; }
+  .more { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 16px; }
+  .more ul { margin: 0.3em 0 0; }
+  table { border-collapse: collapse; width: 100%; margin: 0.8em 0; font-size: 0.95rem; background: var(--surface); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--fill); }
+  th { font-weight: 600; color: var(--ink2); font-size: 0.85rem; }
+  tr:last-child td { border-bottom: 0; }
+  .scroll { overflow-x: auto; }
+  footer { margin-top: 48px; font-size: 0.85rem; color: var(--ink3); }
+</style>
+</head>
+<body>
+<nav class="top"><a href="../">← Equaly</a></nav>
+<article>
+<h1>Does macOS have a built-in equalizer for all sound?</h1>
+<p class="answer">No. macOS has no equalizer in System Settings. The only built-in one is inside the Music app, and it changes the sound of Music alone. A video in a browser, a call or a game is not affected by it.</p>
+<h2>Where the built-in one is</h2>
+<p>Open Music and choose <strong>Window &gt; Equalizer</strong>. Tick <strong>On</strong>, then pick a preset or drag the ten bands. This is a good first stop if everything you listen to plays through Music.</p>
+<p>Some other players have their own equalizer in their settings. Each one only covers that one app, and each has to be set up separately.</p>
+<h2>What System Settings does offer</h2>
+<p><strong>System Settings &gt; Sound</strong> has output volume and left-right balance for each output device. There is no bass, treble or band control there.</p>
+<h2>Equalizing every app at once</h2>
+<p>To change the sound of the whole Mac you need an app that sits between the apps and the speakers. There are two ways such apps work:</p>
+<ul>
+<li><strong>A virtual audio driver.</strong> The app installs a fake output device. Your Mac plays into it, the app processes the sound and passes it on to the real speakers. This works on older versions of macOS. The driver is a system component, so it has to be installed with an administrator password and removed properly when you stop using the app.</li>
+<li><strong>System audio capture.</strong> macOS 14.2 and later can hand an app the sound that other apps are playing. Nothing is installed into the system. macOS asks once for permission to record system audio.</li>
+</ul>
+<h2>The second way, with Equaly</h2>
+<p>Equaly uses system audio capture. It lives in the menu bar and has a 10-band equalizer from 31 Hz to 16 kHz, a preamp and 12 presets. It needs macOS 14.2 or later and a Mac with Apple silicon. It does not run on Intel Macs.</p>
+<p>It is free to download. The on/off switch and the Flat, Bass Boost and Vocal presets are free. The custom bands, the preamp and the other presets are a one-time purchase.</p>
+<h2>What to check before choosing any equalizer app</h2>
+<ul>
+<li>Does it install a driver, and does it come with an uninstaller?</li>
+<li>How much delay does it add? More than a few tens of milliseconds shows up as lips out of sync in video.</li>
+<li>Is it a subscription or a one-time purchase?</li>
+<li>Does turning it off return the sound to exactly what it was?</li>
+</ul>
+</article>
+<div class="get"><img src="../icon.png" alt="Equaly app icon" width="48" height="48"><div><a href="https://apps.apple.com/app/id6827243923"><strong>Equaly on the Mac App Store</strong></a><br>Free to download. macOS 14.2 or later, Apple silicon.</div></div>
+<div class="more"><strong>Related</strong>
+  <ul>
+    <li><a href="../system-wide-equalizer-mac-without-driver/">How to get a system-wide equalizer on a Mac without installing an audio driver</a></li>
+    <li><a href="../bass-boost-on-mac/">How to boost bass on a Mac for every app</a></li>
+    <li><a href="../equalizer-for-browser-video-on-mac/">How to use an equalizer on a Mac for video in a browser without losing lip sync</a></li>
+    <li><a href="../">Equaly help and questions</a></li>
+  </ul>
+</div>
+<footer><a href="../privacy/">Privacy Policy</a> · <a href="../../">Other apps</a><br>Equaly is made by Fei Xu. Audio is processed on your Mac and never recorded or sent.</footer>
+</body>
+</html>

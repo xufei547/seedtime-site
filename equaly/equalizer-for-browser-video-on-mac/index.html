@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use an equalizer on a Mac for video in a browser without losing lip sync</title>
+<meta name="description" content="Streaming sites have no equalizer of their own. How to equalize browser video on a Mac, and how much delay is too much for lips to stay in sync.">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/equaly/equalizer-for-browser-video-on-mac/">
+<meta property="og:title" content="How to use an equalizer on a Mac for video in a browser without losing lip sync">
+<meta property="og:description" content="Streaming sites have no equalizer of their own. How to equalize browser video on a Mac, and how much delay is too much for lips to stay in sync.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/equaly/equalizer-for-browser-video-on-mac/">
+<style>
+  :root { color-scheme: light dark; --ground: #ECEAE5; --surface: #FFFFFF; --ink: #1B1A18; --ink2: #6A6864; --ink3: #7A7874; --accent: #2F55D4; --fill: #F1F0EC; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #141413; --surface: #1F1F1E; --ink: #F2F0EA; --ink2: #A8A59E; --ink3: #8C8983; --accent: #7A94FF; --fill: #2B2B29; } }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; max-width: 700px; margin: 0 auto; padding: 44px 22px 80px; line-height: 1.68; color: var(--ink); background: var(--ground); -webkit-font-smoothing: antialiased; }
+  nav.top { font-size: 0.9rem; margin-bottom: 26px; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.6em; letter-spacing: -0.02em; }
+  h2 { font-size: 1.12rem; margin-top: 2em; margin-bottom: 0.4em; }
+  .answer { font-size: 1.08rem; }
+  a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+  ol, ul { padding-left: 1.2em; } li { margin: 0.4em 0; }
+  .get { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 32px; display: flex; align-items: center; gap: 14px; }
+  .get img { width: 48px; height: 48px; border-radius: 11px; flex: 0 0 auto; }
+  .more { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 16px; }
+  .more ul { margin: 0.3em 0 0; }
+  table { border-collapse: collapse; width: 100%; margin: 0.8em 0; font-size: 0.95rem; background: var(--surface); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--fill); }
+  th { font-weight: 600; color: var(--ink2); font-size: 0.85rem; }
+  tr:last-child td { border-bottom: 0; }
+  .scroll { overflow-x: auto; }
+  footer { margin-top: 48px; font-size: 0.85rem; color: var(--ink3); }
+</style>
+</head>
+<body>
+<nav class="top"><a href="../">← Equaly</a></nav>
+<article>
+<h1>How to use an equalizer on a Mac for video in a browser without losing lip sync</h1>
+<p class="answer">Video sites do not come with an equalizer, so the sound has to be changed after it leaves the browser. A system-wide equalizer does that for every tab at once. The thing to watch is delay, because sound that arrives late makes lips look out of sync.</p>
+<h2>How much delay matters</h2>
+<p>Any equalizer that sits between the browser and the speakers adds some delay. A few milliseconds cannot be seen. Once it reaches several tens of milliseconds, people start to notice that mouths and words do not line up, and by a tenth of a second it is hard to ignore. Music alone hides the delay. Speech on screen shows it.</p>
+<h2>What to look for</h2>
+<ul>
+<li>A stated delay figure. If an app does not say, test it with a video of someone speaking to camera.</li>
+<li>A way to see which mode it is running in, if it has more than one.</li>
+<li>An on/off switch you can reach while the video plays, so you can compare.</li>
+</ul>
+<h2>With Equaly</h2>
+<p>Equaly adds about 8 milliseconds on a MacBook's built-in speakers. The status line in the panel reads <strong>Low latency</strong> when it runs this way.</p>
+<p>If an output device cannot keep up, Equaly switches to a compatible mode on its own, and the status line says so. That mode adds roughly 70 milliseconds, which some people will see in close-up speech. Equaly keeps trying to return to low latency in the background.</p>
+<ol>
+<li>Open Equaly from the menu bar and turn it on.</li>
+<li>Start the video.</li>
+<li>Choose a preset. <strong>Vocal</strong> is free and lifts speech. Podcast &amp; Voice goes further and is part of the one-time purchase.</li>
+<li>Glance at the status line to confirm the mode.</li>
+</ol>
+<h2>Curves that suit video</h2>
+<ul>
+<li><strong>Dialogue hard to follow:</strong> raise 1 kHz to 4 kHz by 2 to 4 dB and cut below 125 Hz.</li>
+<li><strong>Explosions too loud next to speech:</strong> cut 31 Hz to 125 Hz. This lowers rumble but does not even out loud and quiet scenes. That needs a compressor, which an equalizer is not.</li>
+<li><strong>Thin laptop sound:</strong> lift 125 Hz and 250 Hz a little.</li>
+</ul>
+<h2>If sync is off even with the equalizer switched off</h2>
+<p>Then the delay comes from somewhere else. Wireless headphones and speakers add their own, and so do TVs and soundbars. Test with the built-in speakers or wired headphones to find out which part of the chain is late.</p>
+</article>
+<div class="get"><img src="../icon.png" alt="Equaly app icon" width="48" height="48"><div><a href="https://apps.apple.com/app/id6827243923"><strong>Equaly on the Mac App Store</strong></a><br>Free to download. macOS 14.2 or later, Apple silicon.</div></div>
+<div class="more"><strong>Related</strong>
+  <ul>
+    <li><a href="../hear-dialogue-better-on-mac/">How to hear dialogue more clearly on a Mac</a></li>
+    <li><a href="../system-wide-equalizer-mac-without-driver/">How to get a system-wide equalizer on a Mac without installing an audio driver</a></li>
+    <li><a href="../does-macos-have-a-built-in-equalizer/">Does macOS have a built-in equalizer for all sound?</a></li>
+    <li><a href="../">Equaly help and questions</a></li>
+  </ul>
+</div>
+<footer><a href="../privacy/">Privacy Policy</a> · <a href="../../">Other apps</a><br>Equaly is made by Fei Xu. Audio is processed on your Mac and never recorded or sent.</footer>
+</body>
+</html>

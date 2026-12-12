@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to make MacBook speakers sound fuller with an equalizer</title>
+<meta name="description" content="Which frequencies a laptop speaker can and cannot play, an equalizer curve that works with that, and why turning up the lowest bass makes things worse.">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/equaly/make-macbook-speakers-sound-better/">
+<meta property="og:title" content="How to make MacBook speakers sound fuller with an equalizer">
+<meta property="og:description" content="Which frequencies a laptop speaker can and cannot play, an equalizer curve that works with that, and why turning up the lowest bass makes things worse.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/equaly/make-macbook-speakers-sound-better/">
+<style>
+  :root { color-scheme: light dark; --ground: #ECEAE5; --surface: #FFFFFF; --ink: #1B1A18; --ink2: #6A6864; --ink3: #7A7874; --accent: #2F55D4; --fill: #F1F0EC; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #141413; --surface: #1F1F1E; --ink: #F2F0EA; --ink2: #A8A59E; --ink3: #8C8983; --accent: #7A94FF; --fill: #2B2B29; } }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; max-width: 700px; margin: 0 auto; padding: 44px 22px 80px; line-height: 1.68; color: var(--ink); background: var(--ground); -webkit-font-smoothing: antialiased; }
+  nav.top { font-size: 0.9rem; margin-bottom: 26px; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.6em; letter-spacing: -0.02em; }
+  h2 { font-size: 1.12rem; margin-top: 2em; margin-bottom: 0.4em; }
+  .answer { font-size: 1.08rem; }
+  a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+  ol, ul { padding-left: 1.2em; } li { margin: 0.4em 0; }
+  .get { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 32px; display: flex; align-items: center; gap: 14px; }
+  .get img { width: 48px; height: 48px; border-radius: 11px; flex: 0 0 auto; }
+  .more { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 16px; }
+  .more ul { margin: 0.3em 0 0; }
+  table { border-collapse: collapse; width: 100%; margin: 0.8em 0; font-size: 0.95rem; background: var(--surface); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--fill); }
+  th { font-weight: 600; color: var(--ink2); font-size: 0.85rem; }
+  tr:last-child td { border-bottom: 0; }
+  .scroll { overflow-x: auto; }
+  footer { margin-top: 48px; font-size: 0.85rem; color: var(--ink3); }
+</style>
+</head>
+<body>
+<nav class="top"><a href="../">← Equaly</a></nav>
+<article>
+<h1>How to make MacBook speakers sound fuller with an equalizer</h1>
+<p class="answer">A laptop speaker cannot play deep bass, so boosting the lowest bands does little except use up headroom. A curve that cuts the bottom, lifts the upper bass and adds a little presence makes small speakers sound fuller.</p>
+<h2>What small speakers can do</h2>
+<p>Speakers a few centimetres across move very little air. Below roughly 100 Hz they produce almost nothing, whatever you send them. The warmth you can add lives higher up, in the 125 to 250 Hz range, where the speaker still responds.</p>
+<h2>A curve to start from</h2>
+<div class="scroll"><table>
+<tr><th>Band</th><th>Change</th><th>Why</th></tr>
+<tr><td>31 Hz</td><td>−6 dB</td><td>The speaker cannot play it</td></tr>
+<tr><td>62 Hz</td><td>−3 dB</td><td>Mostly wasted</td></tr>
+<tr><td>125 Hz</td><td>+2 dB</td><td>Body</td></tr>
+<tr><td>250 Hz</td><td>+3 dB</td><td>Warmth</td></tr>
+<tr><td>500 Hz</td><td>+1 dB</td><td></td></tr>
+<tr><td>1 kHz</td><td>0</td><td></td></tr>
+<tr><td>2 to 8 kHz</td><td>+1 to +2 dB</td><td>Clarity</td></tr>
+<tr><td>16 kHz</td><td>+1 dB</td><td>Air</td></tr>
+</table></div>
+<p>This is the curve of the <strong>Laptop Speakers</strong> preset in Equaly. Any 10-band equalizer can be set the same way by hand.</p>
+<h2>Leave headroom</h2>
+<p>Raising bands makes the loudest moments louder than the system can carry, and they distort. Lower the preamp by about as much as your biggest boost. For the curve above, −3.5 dB is enough. In Equaly the <strong>Auto</strong> button next to the preamp sets this for you.</p>
+<h2>Adjust by ear</h2>
+<ol>
+<li>Play something you know well at your normal volume.</li>
+<li>If voices sound boxy, bring 250 Hz and 500 Hz down a step.</li>
+<li>If cymbals or S sounds are sharp, bring 4 kHz and 8 kHz down a step.</li>
+<li>Switch the equalizer off and on a few times. The difference should be clear but not dramatic.</li>
+</ol>
+<h2>Things that help without an equalizer</h2>
+<ul>
+<li>Put the laptop on a hard desk. A bed or a lap muffles speakers that fire downwards or through the keyboard.</li>
+<li>Keep the vents and speaker grilles clear of dust.</li>
+<li>Check <strong>System Settings &gt; Sound</strong> and make sure the balance slider is centred.</li>
+</ul>
+<p>In Equaly, Laptop Speakers is part of the one-time purchase. The free presets are Flat, Bass Boost and Vocal.</p>
+</article>
+<div class="get"><img src="../icon.png" alt="Equaly app icon" width="48" height="48"><div><a href="https://apps.apple.com/app/id6827243923"><strong>Equaly on the Mac App Store</strong></a><br>Free to download. macOS 14.2 or later, Apple silicon.</div></div>
+<div class="more"><strong>Related</strong>
+  <ul>
+    <li><a href="../bass-boost-on-mac/">How to boost bass on a Mac for every app</a></li>
+    <li><a href="../why-sound-distorts-when-you-boost-eq/">Why sound distorts when you boost an equalizer, and what the preamp is for</a></li>
+    <li><a href="../does-macos-have-a-built-in-equalizer/">Does macOS have a built-in equalizer for all sound?</a></li>
+    <li><a href="../">Equaly help and questions</a></li>
+  </ul>
+</div>
+<footer><a href="../privacy/">Privacy Policy</a> · <a href="../../">Other apps</a><br>Equaly is made by Fei Xu. Audio is processed on your Mac and never recorded or sent.</footer>
+</body>
+</html>

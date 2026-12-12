@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to get a system-wide equalizer on a Mac without installing an audio driver</title>
+<meta name="description" content="On macOS 14.2 and later an equalizer can work on all sound without a virtual audio driver. What that means, what you give up, and how to set it up.">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/equaly/system-wide-equalizer-mac-without-driver/">
+<meta property="og:title" content="How to get a system-wide equalizer on a Mac without installing an audio driver">
+<meta property="og:description" content="On macOS 14.2 and later an equalizer can work on all sound without a virtual audio driver. What that means, what you give up, and how to set it up.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/equaly/system-wide-equalizer-mac-without-driver/">
+<style>
+  :root { color-scheme: light dark; --ground: #ECEAE5; --surface: #FFFFFF; --ink: #1B1A18; --ink2: #6A6864; --ink3: #7A7874; --accent: #2F55D4; --fill: #F1F0EC; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #141413; --surface: #1F1F1E; --ink: #F2F0EA; --ink2: #A8A59E; --ink3: #8C8983; --accent: #7A94FF; --fill: #2B2B29; } }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; max-width: 700px; margin: 0 auto; padding: 44px 22px 80px; line-height: 1.68; color: var(--ink); background: var(--ground); -webkit-font-smoothing: antialiased; }
+  nav.top { font-size: 0.9rem; margin-bottom: 26px; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.6em; letter-spacing: -0.02em; }
+  h2 { font-size: 1.12rem; margin-top: 2em; margin-bottom: 0.4em; }
+  .answer { font-size: 1.08rem; }
+  a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+  ol, ul { padding-left: 1.2em; } li { margin: 0.4em 0; }
+  .get { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 32px; display: flex; align-items: center; gap: 14px; }
+  .get img { width: 48px; height: 48px; border-radius: 11px; flex: 0 0 auto; }
+  .more { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 16px; }
+  .more ul { margin: 0.3em 0 0; }
+  table { border-collapse: collapse; width: 100%; margin: 0.8em 0; font-size: 0.95rem; background: var(--surface); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--fill); }
+  th { font-weight: 600; color: var(--ink2); font-size: 0.85rem; }
+  tr:last-child td { border-bottom: 0; }
+  .scroll { overflow-x: auto; }
+  footer { margin-top: 48px; font-size: 0.85rem; color: var(--ink3); }
+</style>
+</head>
+<body>
+<nav class="top"><a href="../">← Equaly</a></nav>
+<article>
+<h1>How to get a system-wide equalizer on a Mac without installing an audio driver</h1>
+<p class="answer">On macOS 14.2 or later, an equalizer can use the system's own audio capture instead of a virtual driver. You allow it once to record system audio, and it then changes the sound of every app. Nothing is added to the system folders.</p>
+<h2>Why the driver matters</h2>
+<p>Older system-wide equalizers install a virtual output device. It lives in <em>/Library/Audio/Plug-Ins/HAL</em> and loads every time the Mac starts audio, whether the app is open or not. If the driver stops working after a macOS update, sound can go missing until the driver is updated or removed. Dragging the app to the Trash does not remove the driver.</p>
+<p>A capture-based equalizer has none of that. When the app is not running, it is not part of the audio path at all.</p>
+<h2>How to tell which kind an app is</h2>
+<ul>
+<li>It asks for an administrator password during setup: it is installing a driver.</li>
+<li>A new device with the app's name appears in <strong>System Settings &gt; Sound &gt; Output</strong>: that is the driver.</li>
+<li>macOS shows a prompt about recording system audio and nothing else: it uses capture.</li>
+</ul>
+<h2>Setting up Equaly</h2>
+<ol>
+<li>Install Equaly from the App Store and open it. It appears in the menu bar. There is no Dock icon.</li>
+<li>Click <strong>Turn On Equalizer</strong>. macOS asks whether Equaly may record system audio. Click Allow. This is asked once.</li>
+<li>Play something. The status line in the panel changes to <strong>Low latency</strong>.</li>
+<li>Pick a preset. Flat, Bass Boost and Vocal are free.</li>
+</ol>
+<p>The sound passes through memory a few milliseconds at a time. Equaly does not save it and has no network access.</p>
+<h2>What you give up</h2>
+<ul>
+<li>It needs macOS 14.2 or later and Apple silicon. On an older system or an Intel Mac, a driver-based equalizer is still the only option.</li>
+<li>Equaly applies one curve to all apps. It does not set a different curve per app.</li>
+<li>It has ten fixed bands. It is not a parametric equalizer and does not import headphone correction files.</li>
+</ul>
+<h2>Removing it</h2>
+<p>Quit Equaly and drag it to the Trash. There is no driver to uninstall. With the switch off or the app quit, the Mac sounds as it did before.</p>
+</article>
+<div class="get"><img src="../icon.png" alt="Equaly app icon" width="48" height="48"><div><a href="https://apps.apple.com/app/id6827243923"><strong>Equaly on the Mac App Store</strong></a><br>Free to download. macOS 14.2 or later, Apple silicon.</div></div>
+<div class="more"><strong>Related</strong>
+  <ul>
+    <li><a href="../does-macos-have-a-built-in-equalizer/">Does macOS have a built-in equalizer for all sound?</a></li>
+    <li><a href="../equalizer-for-browser-video-on-mac/">How to use an equalizer on a Mac for video in a browser without losing lip sync</a></li>
+    <li><a href="../why-sound-distorts-when-you-boost-eq/">Why sound distorts when you boost an equalizer, and what the preamp is for</a></li>
+    <li><a href="../">Equaly help and questions</a></li>
+  </ul>
+</div>
+<footer><a href="../privacy/">Privacy Policy</a> · <a href="../../">Other apps</a><br>Equaly is made by Fei Xu. Audio is processed on your Mac and never recorded or sent.</footer>
+</body>
+</html>

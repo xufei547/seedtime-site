@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why sound distorts when you boost an equalizer, and what the preamp is for</title>
+<meta name="description" content="Boosting equalizer bands can push the signal past full scale. What clipping is, how the preamp prevents it, and how to set it.">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/equaly/why-sound-distorts-when-you-boost-eq/">
+<meta property="og:title" content="Why sound distorts when you boost an equalizer, and what the preamp is for">
+<meta property="og:description" content="Boosting equalizer bands can push the signal past full scale. What clipping is, how the preamp prevents it, and how to set it.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/equaly/why-sound-distorts-when-you-boost-eq/">
+<style>
+  :root { color-scheme: light dark; --ground: #ECEAE5; --surface: #FFFFFF; --ink: #1B1A18; --ink2: #6A6864; --ink3: #7A7874; --accent: #2F55D4; --fill: #F1F0EC; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #141413; --surface: #1F1F1E; --ink: #F2F0EA; --ink2: #A8A59E; --ink3: #8C8983; --accent: #7A94FF; --fill: #2B2B29; } }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; max-width: 700px; margin: 0 auto; padding: 44px 22px 80px; line-height: 1.68; color: var(--ink); background: var(--ground); -webkit-font-smoothing: antialiased; }
+  nav.top { font-size: 0.9rem; margin-bottom: 26px; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.6em; letter-spacing: -0.02em; }
+  h2 { font-size: 1.12rem; margin-top: 2em; margin-bottom: 0.4em; }
+  .answer { font-size: 1.08rem; }
+  a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+  ol, ul { padding-left: 1.2em; } li { margin: 0.4em 0; }
+  .get { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 32px; display: flex; align-items: center; gap: 14px; }
+  .get img { width: 48px; height: 48px; border-radius: 11px; flex: 0 0 auto; }
+  .more { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 16px; }
+  .more ul { margin: 0.3em 0 0; }
+  table { border-collapse: collapse; width: 100%; margin: 0.8em 0; font-size: 0.95rem; background: var(--surface); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--fill); }
+  th { font-weight: 600; color: var(--ink2); font-size: 0.85rem; }
+  tr:last-child td { border-bottom: 0; }
+  .scroll { overflow-x: auto; }
+  footer { margin-top: 48px; font-size: 0.85rem; color: var(--ink3); }
+</style>
+</head>
+<body>
+<nav class="top"><a href="../">← Equaly</a></nav>
+<article>
+<h1>Why sound distorts when you boost an equalizer, and what the preamp is for</h1>
+<p class="answer">Digital audio has a ceiling called full scale. Most music is already mastered close to it, so raising any band pushes the loudest moments over. The preamp lowers everything first so the boosted parts still fit.</p>
+<h2>What goes wrong</h2>
+<p>When a sample goes past full scale it cannot be stored or played, so something has to give. If the peak is chopped off, you hear crackle or a harsh edge. That is clipping. If a limiter catches it instead, the level dips for a moment each time, and on a steady beat the whole mix seems to pump.</p>
+<h2>Why volume does not fix it</h2>
+<p>The volume slider comes after the equalizer. Turning it down makes the distortion quieter but leaves it in the sound. The level has to come down before the bands are applied. That is the job of the preamp.</p>
+<h2>How much to lower it</h2>
+<ul>
+<li>A safe rule: lower the preamp by the size of your largest boost. With a +6 dB band, set the preamp to −6 dB.</li>
+<li>Neighbouring bands overlap. Several raised bands side by side add up to more than any one of them, so a wide boost needs a little extra.</li>
+<li>Cuts need nothing. A curve that only lowers bands can keep the preamp at 0.</li>
+</ul>
+<p>The sound will be quieter. Make up for it with the volume control, which is safe because it comes last.</p>
+<h2>In Equaly</h2>
+<p>The preamp slider sits under the bands. The <strong>Auto</strong> button next to it works out the highest point of your current curve and sets the preamp so that point stays just under full scale. Press it again after you change the bands.</p>
+<p>If the sound still reaches full scale, Equaly turns it down for a moment instead of clipping it. Both channels move together so the stereo image does not shift. This is a safety net. If you can hear it working, lower the preamp.</p>
+<h2>A quick test</h2>
+<ol>
+<li>Pick the loudest, densest track you have.</li>
+<li>Set the system volume low so you are judging quality, not loudness.</li>
+<li>Switch the equalizer on and off during the loudest passage.</li>
+<li>If the equalized version sounds rougher or seems to breathe with the beat, lower the preamp by one more decibel and try again.</li>
+</ol>
+<p>The preamp and the custom bands are part of the one-time purchase in Equaly. The three free presets already carry a suitable preamp.</p>
+</article>
+<div class="get"><img src="../icon.png" alt="Equaly app icon" width="48" height="48"><div><a href="https://apps.apple.com/app/id6827243923"><strong>Equaly on the Mac App Store</strong></a><br>Free to download. macOS 14.2 or later, Apple silicon.</div></div>
+<div class="more"><strong>Related</strong>
+  <ul>
+    <li><a href="../bass-boost-on-mac/">How to boost bass on a Mac for every app</a></li>
+    <li><a href="../make-macbook-speakers-sound-better/">How to make MacBook speakers sound fuller with an equalizer</a></li>
+    <li><a href="../system-wide-equalizer-mac-without-driver/">How to get a system-wide equalizer on a Mac without installing an audio driver</a></li>
+    <li><a href="../">Equaly help and questions</a></li>
+  </ul>
+</div>
+<footer><a href="../privacy/">Privacy Policy</a> · <a href="../../">Other apps</a><br>Equaly is made by Fei Xu. Audio is processed on your Mac and never recorded or sent.</footer>
+</body>
+</html>
