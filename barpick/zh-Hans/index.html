@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在 iPad 和 iPhone 上试听 MIDI 鼓点和鼓花 | BarPick</title>
+<meta name="description" content="导入自己的 MIDI 鼓点文件夹，固定主节奏，听不同鼓花怎样接回第一小节。这里可以试听两段示例，下载四小节 MIDI，在编曲软件里改音符。">
+<meta name="theme-color" content="#f6f5ed">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/">
+<link rel="alternate" hreflang="en" href="https://xufei547.github.io/seedtime-site/barpick/">
+<link rel="alternate" hreflang="zh-Hans" href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/">
+<link rel="alternate" hreflang="ja" href="https://xufei547.github.io/seedtime-site/barpick/ja/">
+<link rel="alternate" hreflang="x-default" href="https://xufei547.github.io/seedtime-site/barpick/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/">
+<meta property="og:site_name" content="BarPick">
+<meta property="og:title" content="在 iPad 和 iPhone 上试听 MIDI 鼓点和鼓花 | BarPick">
+<meta property="og:description" content="导入自己的 MIDI 鼓点文件夹，固定主节奏，听不同鼓花怎样接回第一小节。这里可以试听两段示例，下载四小节 MIDI，在编曲软件里改音符。">
+<meta property="og:image" content="https://xufei547.github.io/seedtime-site/barpick/media/icon.png">
+<link rel="icon" type="image/png" href="../media/icon.png">
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "BarPick", "url": "https://xufei547.github.io/seedtime-site/barpick/zh-Hans/", "inLanguage": "zh-Hans", "operatingSystem": ["iOS 17 or later", "iPadOS 17 or later"], "applicationCategory": "MultimediaApplication", "screenshot": "https://xufei547.github.io/seedtime-site/barpick/media/panel-zh-Hans.png", "description": "用 BarPick 在 iPad 或 iPhone 上试听自己的 MIDI 鼓点。先听第四小节的过门，再听主节奏回来。五秒就能换一段。", "image": "https://xufei547.github.io/seedtime-site/barpick/media/icon.png", "author": {"@type": "Person", "name": "Fei Xu"}, "softwareHelp": "https://xufei547.github.io/seedtime-site/barpick/zh-Hans/support/", "applicationSubCategory": "MIDI", "featureList": ["Standard MIDI", "AUv3", "4/4", "96 BPM"]}</script>
+<script src="../play.js" defer></script>
+</head>
+<body id="top">
+<header class="frame">
+  <div class="lockup"><svg viewBox="0 0 44 42" width="39" height="39" aria-hidden="true">
+    <path d="M3 19v4m7-12v20m8-28v36m8-25v14m8-21v28m7-17v6"/></svg>BarPick</div>
+  <nav aria-label="语言"><a href="../" hreflang="en" lang="en">English</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简中</a><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a></nav>
+</header>
+<main>
+ <section class="hero frame">
+  <div class="intro">
+    <div class="label"><i></i>iPhone &amp; iPad <span>/</span> 开发预览</div>
+    <h1>哪段鼓花<br><em>接得更顺？</em></h1>
+    <p>用 BarPick 在 iPad 或 iPhone 上试听自己的 MIDI 鼓点。先听第四小节的过门，再听主节奏回来。五秒就能换一段。</p>
+    <a class="jump" href="#guide">使用方法 <span aria-hidden="true">↓</span></a>
+  </div>
+  <section class="deck" aria-labelledby="listen">
+    <div class="deckTitle"><h2 id="listen">对比两段鼓花</h2><span>96 BPM&nbsp; / &nbsp;4/4</span></div>
+    <div class="bars"><b>每段 5 秒</b><span>第 4 小节 · 鼓花</span><span>第 1 小节 · 主节奏</span></div>
+    <div class="track tom">
+      <div class="head"><strong><span>A</span> Tom Fall</strong>
+        <a download="BarPick-tom-96.mid" href="../media/BarPick-tom-96.mid" aria-label="下载 MIDI · Tom Fall">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20"><path d="M10 2v10m-4-4 4 4 4-4M3 14v3h14v-3"/></svg>下载 MIDI</a>
+      </div>
+      <audio controls preload="metadata" src="../media/tom.wav" aria-label="Tom Fall"></audio>
+      <div class="controls" hidden>
+        <button class="play" aria-label="播放 · Tom Fall" data-start="播放 · Tom Fall" data-stop="停止 · Tom Fall">
+          <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+          <path class="triangle" d="M8 4.6Q8 3 9.7 4L25 13Q26.5 14 25 15L9.7 24Q8 25 8 23.4Z"/>
+          <rect class="square" x="6" y="6" width="16" height="16" rx="1.5"/></svg>
+        </button>
+        <div class="timeline" aria-hidden="true"><img class="wave" src="../media/tom.svg" alt=""><div class="elapsed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 68" preserveAspectRatio="none"><path d="M2 11v46M6 21v26M10 21v26M14 24v20M18 25v18M22 27v14M26 29v10M30 30v8M34 26v16M38 29v10M42 30v8M46 31v6M50 28v12M54 29v10M58 30v8M62 31v6M66 15v38M70 27v14M74 31v6M78 32v4M82 32v4M86 32v4M90 32v4M94 32v4M98 13v42M102 19v30M106 24v20M110 25v18M114 27v14M118 29v10M122 31v6M126 32v4M130 12v44M134 22v24M138 24v20M142 24v20M146 27v14M150 29v10M154 31v6M158 31v6M162 26v16M166 28v12M170 30v8M174 30v8M178 15v38M182 21v26M186 24v20M190 25v18M194 19v30M198 25v18M202 28v12M206 30v8M210 22v24M214 26v16M218 29v10M222 31v6M226 18v32M230 22v24M234 26v16M238 28v12M242 18v32M246 22v24M250 28v12M254 30v8M258 11v46M262 17v34M266 18v32M270 23v22M274 24v20M278 26v16M282 26v16M286 29v10M290 27v14M294 29v10M298 30v8M302 31v6M306 28v12M310 29v10M314 30v8M318 31v6M322 15v38M326 27v14M330 31v6M334 32v4M338 32v4M342 32v4M346 32v4M350 32v4M354 13v42M358 19v30M362 21v26M366 24v20M370 28v12M374 28v12M378 31v6M382 31v6M386 11v46M390 20v28M394 21v26M398 25v18M402 27v14M406 29v10M410 30v8M414 31v6M418 28v12M422 28v12M426 29v10M430 30v8M434 16v36M438 21v26M442 23v22M446 26v16M450 14v40M454 24v20M458 28v12M462 31v6M466 32v4M470 32v4M474 32v4M478 32v4M482 26v16M486 27v14M490 29v10M494 30v8M498 30v8M502 31v6M506 32v4M510 32v4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div><i></i></div>
+      </div>
+      <a class="fallback" hidden href="../media/tom.wav">打开音频 · Tom Fall</a>
+    </div>
+<div class="track snare">
+      <div class="head"><strong><span>B</span> Snare Lift</strong>
+        <a download="BarPick-snare-96.mid" href="../media/BarPick-snare-96.mid" aria-label="下载 MIDI · Snare Lift">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20"><path d="M10 2v10m-4-4 4 4 4-4M3 14v3h14v-3"/></svg>下载 MIDI</a>
+      </div>
+      <audio controls preload="metadata" src="../media/snare.wav" aria-label="Snare Lift"></audio>
+      <div class="controls" hidden>
+        <button class="play" aria-label="播放 · Snare Lift" data-start="播放 · Snare Lift" data-stop="停止 · Snare Lift">
+          <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+          <path class="triangle" d="M8 4.6Q8 3 9.7 4L25 13Q26.5 14 25 15L9.7 24Q8 25 8 23.4Z"/>
+          <rect class="square" x="6" y="6" width="16" height="16" rx="1.5"/></svg>
+        </button>
+        <div class="timeline" aria-hidden="true"><img class="wave" src="../media/snare.svg" alt=""><div class="elapsed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 68" preserveAspectRatio="none"><path d="M2 11v46M6 21v26M10 21v26M14 24v20M18 25v18M22 27v14M26 29v10M30 30v8M34 26v16M38 29v10M42 30v8M46 31v6M50 28v12M54 29v10M58 30v8M62 31v6M66 15v38M70 27v14M74 31v6M78 32v4M82 32v4M86 32v4M90 32v4M94 32v4M98 13v42M102 19v30M106 24v20M110 25v18M114 27v14M118 29v10M122 31v6M126 32v4M130 10v48M134 20v28M138 24v20M142 24v20M146 20v28M150 26v16M154 31v6M158 31v6M162 19v30M166 26v16M170 29v10M174 30v8M178 17v34M182 24v20M186 27v14M190 28v12M194 16v36M198 24v20M202 30v8M206 32v4M210 16v36M214 28v12M218 31v6M222 32v4M226 14v40M230 25v18M234 29v10M238 30v8M242 14v40M246 25v18M250 30v8M254 32v4M258 11v46M262 17v34M266 18v32M270 23v22M274 24v20M278 26v16M282 26v16M286 29v10M290 27v14M294 29v10M298 30v8M302 31v6M306 28v12M310 29v10M314 30v8M318 31v6M322 15v38M326 27v14M330 31v6M334 32v4M338 32v4M342 32v4M346 32v4M350 32v4M354 13v42M358 19v30M362 21v26M366 24v20M370 28v12M374 28v12M378 31v6M382 31v6M386 11v46M390 20v28M394 21v26M398 25v18M402 27v14M406 29v10M410 30v8M414 31v6M418 28v12M422 28v12M426 29v10M430 30v8M434 16v36M438 21v26M442 23v22M446 26v16M450 14v40M454 24v20M458 28v12M462 31v6M466 32v4M470 32v4M474 32v4M478 32v4M482 26v16M486 27v14M490 29v10M494 30v8M498 30v8M502 31v6M506 32v4M510 32v4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div><i></i></div>
+      </div>
+      <a class="fallback" hidden href="../media/snare.wav">打开音频 · Snare Lift</a>
+    </div>
+    <p>试听带伴奏。每个 MIDI 文件只含四小节鼓点。</p>
+  </section>
+ </section>
+ <section id="guide">
+  <div class="frame how">
+    <div class="panel"><img src="../media/panel-zh-Hans.png" loading="lazy" width="750" height="1310" alt="BarPick 的第四小节面板，主节奏为 Backbeat，已选 Tom Fall"></div>
+    <div class="instructions"><div class="label">使用方法</div>
+      <h2>在 iPad 上，怎么试听一整个文件夹的 MIDI 鼓点？</h2><ol><li>打开 BarPick，导入文件夹。按文件名或目录名搜索。点图钉选定主节奏，再选「第四小节」。</li><li>先点 Tom Fall，再点 Snare Lift。想跟着循环听，就点「试一次」。下一小节响一遍，随后回到主节奏。</li><li>挑好了就点「用于第 4 小节」，再导出四小节 MIDI。想保留整段鼓点，切到「原片段」再导出。</li></ol>
+    </div>
+  </div>
+ </section>
+ <section class="frame faq">
+  <h2>导入前常见问题</h2>
+  <div><h3>能把某一下军鼓改轻吗？</h3><p>可以在编曲软件里改。上面的 Snare Lift 有 58 个鼓点。我们在 Mac 版 LMMS 1.3.0-alpha.2 里把最后一颗军鼓的力度从 121 改到 67，再把 MIDI 导回 BarPick。其余 57 个鼓点的位置、音高和力度都没变。这次只验证了文件往返。</p></div><div><h3>已有歌曲怎么沿用原速度？</h3><p>独立版导出时选「不写入速度」。导入后检查工程速度，有些软件会自行设置。独立版试听固定为 96 BPM。新工程可选「写入 96 BPM」，上面两个示例都带这个速度。</p></div><div><h3>能读哪些文件？</h3><p>支持 4/4 拍的标准 MIDI 格式 0 和 1，长度 1 至 12 小节。请用通道 10 或单通道，鼓音范围为 35 至 81。每份最多 768 个鼓点、256 KB。导出时使用短鼓音，不含伴奏音频。</p></div><div><h3>一定要有支持 AUv3 的编曲软件吗？</h3><p>用独立版就能试听和导出。另附的 AUv3 MIDI 效果只发送音符。使用插件时，需要宿主支持 MIDI 效果、播放同步和 MIDI 输出。请在空乐器轨上选鼓组。能否直接录回取决于宿主。</p></div>
+  <div><h3>哪些功能可以免费试？</h3><p>网页上的两段鼓花可以直接听，也能下载 MIDI。独立 App 可免费试听内置节奏，每次比较最多 10 段自己的素材，免费导出一次个人 MIDI。BarPick Pro 支持搜索每个文件夹中最多 4,096 个文件，导出次数不限。使用 AUv3 插件无需订阅。</p></div>
+ </section>
+</main>
+<footer class="frame"><div><strong>BarPick</strong> <span>iOS 17+ &nbsp; / &nbsp; iPadOS 17+</span>
+ <p>BarPick 的 iPhone 和 iPad 版仍在开发中。现在可以试听并下载本页的 MIDI 示例。</p><div class="footlinks"><a href="support/">使用帮助</a><a href="privacy/">隐私政策</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用条款</a></div></div><a href="#top">回到顶部 <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>
