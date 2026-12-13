@@ -1,0 +1,57 @@
+*{box-sizing:border-box}
+:root{--cream:#fff5df;--ink:#101831;--gold:#ffda97;--mint:#99e6cb;color-scheme:dark}
+body{background:var(--ink);color:var(--cream);font:18px/1.6 "Avenir Next","PingFang SC",system-ui,sans-serif;margin:0}
+a{color:inherit;text-underline-offset:.22em}a:hover{color:#ff997f}
+nav,main,footer{max-width:1200px;width:90%;margin:auto}
+nav,footer{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+nav{padding:27px 0;font-size:16px}nav a{text-decoration:none;font-weight:600}
+.logo{display:flex;align-items:center;gap:11px;font-size:25px;letter-spacing:-.045em;font-weight:700;margin-right:auto}
+.logo img{border-radius:23%;width:39px}
+h1,h2,h3,p{margin:0}
+h1,h2{font:700 clamp(3.5rem,6.8vw,6.4rem)/1.01 Georgia,serif;letter-spacing:-.057em;text-wrap:balance}
+h2{font-size:clamp(2.2rem,4vw,3.9rem)}
+:lang(zh-Hans) :is(h1,h2){font-family:"PingFang SC",sans-serif;letter-spacing:-.045em;line-height:1.15}
+em{color:var(--gold)}:lang(zh-Hans) em{font-style:normal}
+.hero{position:relative;min-height:clamp(440px,44vw,600px);isolation:isolate;display:flex;align-items:center}
+.hero>img{position:absolute;width:70%;right:-5%;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 25%),linear-gradient(transparent,#000 9%,#000 86%,transparent),linear-gradient(270deg,transparent,#000 5%);mask-composite:intersect}
+.hero p{max-width:min(36vw,436px);font-size:clamp(16px,1.48vw,21px);margin:21px 0 25px;color:#e3e1e8;line-height:1.48}
+.kicker{display:block;color:var(--mint);font-size:14px;letter-spacing:.09em;font-weight:700;text-transform:uppercase;margin-bottom:18px}
+.cta,.switch a{display:inline-flex;align-items:center;padding:12px 24px;font-weight:650;background:var(--gold);border-radius:30px;color:var(--ink);text-decoration:none;gap:10px}.cta:hover,.switch a:hover{background:#fff;color:var(--ink)}
+#listen{scroll-margin-top:25px;background:#f9edd8;color:var(--ink);padding:36px 4%;border-radius:25px;margin:24px 0 72px;display:grid;grid-template-columns:1fr 1.08fr;gap:6%;align-items:center}
+#listen h2{font-size:clamp(2rem,3.1vw,3rem);margin-bottom:12px}
+#listen .kicker{color:#823f29;margin-bottom:9px}
+#listen p{font-size:17px;line-height:1.5}
+.voices:not([hidden]){display:flex;gap:5px;margin-bottom:12px}
+.voices button{font:650 15px "Avenir Next","PingFang SC",sans-serif;flex:1;cursor:pointer;border:0;border-bottom:3px solid #dccbb2;color:var(--ink);padding:8px 0;background:transparent}
+.voices button[aria-pressed=true]{border-color:#a63e1d;color:#923215}
+.sample{display:inline-block;margin-top:14px;font-weight:650;font-size:15px;color:#723f25}
+.sample:hover{color:#7b2915}
+.hero h1{font-size:clamp(3.15rem,6.3vw,5.9rem)}
+.switch{display:flex;gap:7px;flex-wrap:wrap}
+.switch a{font-size:15px;border:1px solid #c6bba8;padding:10px 12px;background:transparent}
+.switch a[aria-current=true]{background:#183f3d;color:white;border-color:#183f3d}
+audio{display:block;width:100%;margin-top:18px;height:46px;color-scheme:light}
+.feature{display:grid;grid-template-columns:.84fr 1.16fr;gap:6%;align-items:center;margin:90px 0}
+.feature img{width:100%;border-radius:18px;box-shadow:0 0 0 1px #ffffff2b,0 19px 49px #04071a88}
+.feature p,article p{margin:18px 0;color:#dedfea}
+.paths{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin:50px 0}
+.paths a{border-top:1px solid #47526d;padding-top:27px;font-size:clamp(24px,2vw,32px);font-weight:600;line-height:1.26;text-decoration:none}
+.paths .kicker{margin:0 0 12px}
+article{max-width:810px;margin:60px auto}article h1{font-size:clamp(2.75rem,5.2vw,4.55rem);margin-bottom:24px}
+article h2{font:700 26px/1.32 "Avenir Next","PingFang SC",sans-serif;letter-spacing:-.025em;margin-top:38px;color:var(--gold)}
+article img{width:100%;border-radius:18px;margin:22px 0}
+small,.credit,footer{font-size:14px;line-height:1.6;color:#c0c7d9}
+.credit{margin:50px 0 28px}
+footer{border-top:1px solid #495370;padding:24px 0 48px;gap:20px}footer span{margin-right:auto}
+@media(max-width:830px){
+nav{gap:14px;font-size:14px;padding:18px 0}.logo{font-size:20px;gap:7px}.logo img{width:32px}
+.hero{display:flex;flex-direction:column;min-height:0;align-items:stretch;padding-top:24px}
+.hero>img{position:relative;width:110%;right:5%;margin-top:-36px;mask-image:linear-gradient(transparent,#000 21%,#000 87%,transparent)}
+.hero h1{font-size:clamp(2.75rem,12.2vw,5.6rem)}.hero p{max-width:480px;margin:15px 0 19px}
+.hero .kicker{font-size:12px;margin-bottom:13px}.cta{font-size:16px;padding:10px 19px}
+#listen,.feature,.paths{display:block;margin:22px 0 46px}
+#listen{padding:24px 20px;border-radius:17px}#listen p{font-size:16px}
+.voices button{font-size:14px}.voices{margin-top:16px}.switch{margin-top:9px;gap:6px}.switch a{font-size:14px;padding:9px 10px}
+.feature img{margin-top:10px}.paths a{display:block;margin:24px 0}article{margin:30px 0}article h2{font-size:23px}body{font-size:17px}
+footer{gap:12px}footer span{width:100%}
+}
