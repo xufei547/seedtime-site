@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to keep different equalizer settings for headphones and speakers on a Mac</title>
+<meta name="description" content="Headphones and laptop speakers need opposite corrections. How to give each output device its own equalizer settings on a Mac so they switch on their own.">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/equaly/different-eq-for-headphones-and-speakers-mac/">
+<meta property="og:title" content="How to keep different equalizer settings for headphones and speakers on a Mac">
+<meta property="og:description" content="Headphones and laptop speakers need opposite corrections. How to give each output device its own equalizer settings on a Mac so they switch on their own.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/equaly/different-eq-for-headphones-and-speakers-mac/">
+<style>
+  :root { color-scheme: light dark; --ground: #ECEAE5; --surface: #FFFFFF; --ink: #1B1A18; --ink2: #6A6864; --ink3: #7A7874; --accent: #2F55D4; --fill: #F1F0EC; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #141413; --surface: #1F1F1E; --ink: #F2F0EA; --ink2: #A8A59E; --ink3: #8C8983; --accent: #7A94FF; --fill: #2B2B29; } }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; max-width: 700px; margin: 0 auto; padding: 44px 22px 80px; line-height: 1.68; color: var(--ink); background: var(--ground); -webkit-font-smoothing: antialiased; }
+  nav.top { font-size: 0.9rem; margin-bottom: 26px; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.6em; letter-spacing: -0.02em; }
+  h2 { font-size: 1.12rem; margin-top: 2em; margin-bottom: 0.4em; }
+  .answer { font-size: 1.08rem; }
+  a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+  ol, ul { padding-left: 1.2em; } li { margin: 0.4em 0; }
+  .get { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 32px; display: flex; align-items: center; gap: 14px; }
+  .get img { width: 48px; height: 48px; border-radius: 11px; flex: 0 0 auto; }
+  .more { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 16px; }
+  .more ul { margin: 0.3em 0 0; }
+  table { border-collapse: collapse; width: 100%; margin: 0.8em 0; font-size: 0.95rem; background: var(--surface); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--fill); }
+  th { font-weight: 600; color: var(--ink2); font-size: 0.85rem; }
+  tr:last-child td { border-bottom: 0; }
+  th:first-child, td:first-child, th:nth-child(2), td:nth-child(2) { white-space: nowrap; }
+  .scroll { overflow-x: auto; }
+  footer { margin-top: 48px; font-size: 0.85rem; color: var(--ink3); }
+</style>
+</head>
+<body>
+<nav class="top"><a href="../">← Equaly</a></nav>
+<article>
+<h1>How to keep different equalizer settings for headphones and speakers on a Mac</h1>
+<p class="answer">Laptop speakers want the low bass cut and the mids lifted. Most headphones want the opposite. One curve for both is a compromise, so use an equalizer that stores settings for each output device and switches when the device changes.</p>
+<h2>Why one curve does not fit both</h2>
+<div class="scroll"><table>
+<tr><th></th><th>Laptop speakers</th><th>Headphones</th></tr>
+<tr><td>31 to 62 Hz</td><td>Cut. They cannot play it.</td><td>Often lift a little.</td></tr>
+<tr><td>125 to 250 Hz</td><td>Lift for body.</td><td>Leave or lift slightly.</td></tr>
+<tr><td>2 to 8 kHz</td><td>Lift a little for clarity.</td><td>Leave or trim if sharp.</td></tr>
+<tr><td>Extra loudness</td><td>Sometimes needed.</td><td>Rarely, and risky.</td></tr>
+</table></div>
+<p>A speaker curve played through headphones sounds thin. A headphone curve played through laptop speakers wastes headroom on bass that never comes out.</p>
+<h2>How macOS identifies a device</h2>
+<p>Every output has its own identity in macOS: the built-in speakers, each pair of wireless headphones, a USB interface, a display's speakers. Wired headphones in the headphone jack count as their own output on current MacBooks. An equalizer can use that identity as the key for its settings.</p>
+<h2>With Equaly</h2>
+<p>Equaly keeps separate settings for each output device. There is nothing to configure.</p>
+<ol>
+<li>With the speakers playing, set the curve you like.</li>
+<li>Connect the headphones. The first time, they start from the curve you just had, with Boost off.</li>
+<li>Change the curve for the headphones.</li>
+<li>Disconnect them. The speaker settings come back. Connect them again and the headphone settings come back.</li>
+</ol>
+<p>The panel shows the name of the current device in its status line, so you can see which settings you are editing. The first time settings change because of a device switch, a one-line note in the panel says so.</p>
+<p>This works in the free version too. With the free presets you could keep Bass Boost on the headphones and Vocal on the speakers, for example.</p>
+<h2>Starting points</h2>
+<ul>
+<li><strong>Built-in speakers:</strong> the Laptop Speakers preset, or by hand −6 dB at 31 Hz, +3 dB at 250 Hz, +2 dB from 4 to 8 kHz.</li>
+<li><strong>Headphones:</strong> the Headphones preset, or by hand +3 dB at 31 and 62 Hz, −1 dB at 500 Hz, −2 dB at 16 kHz.</li>
+<li><strong>External speakers or a monitor:</strong> start flat and change one band at a time.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>Settings follow the output device, not the app. Music and a video call on the same headphones share one curve.</li>
+<li>Equaly remembers up to 32 devices. Past that, the one used longest ago is forgotten.</li>
+<li>When several outputs are combined into one multi-output device, the settings of the first device in the group are used.</li>
+</ul>
+</article>
+<div class="get"><img src="../icon.png" alt="Equaly app icon" width="48" height="48"><div><a href="https://apps.apple.com/app/id6827243923"><strong>Equaly on the Mac App Store</strong></a><br>Free to download. macOS 14.2 or later, Apple silicon.</div></div>
+<div class="more"><strong>Related</strong>
+  <ul>
+    <li><a href="../make-macbook-speakers-sound-better/">How to make MacBook speakers sound fuller with an equalizer</a></li>
+    <li><a href="../bass-boost-on-mac/">How to boost bass on a Mac for every app</a></li>
+    <li><a href="../macbook-speakers-too-quiet/">MacBook too quiet at full volume: how to make it louder</a></li>
+    <li><a href="../">Equaly help and questions</a></li>
+  </ul>
+</div>
+<footer><a href="../privacy/">Privacy Policy</a> · <a href="../../">Other apps</a><br>Equaly is made by Fei Xu. Audio is processed on your Mac and never recorded or sent.</footer>
+</body>
+</html>
