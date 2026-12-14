@@ -151,3 +151,27 @@ article.doc{max-width:740px;padding:50px 0 76px;overflow-wrap:anywhere}
 .doc .contact{border-left:5px solid var(--lime);padding:4px 18px;margin:24px 0 32px}
 .doc .contact p{margin:0 0 6px}
 @media(max-width:600px){article.doc{padding:30px 0 46px}.doc h2{font-size:20px;margin-top:23px}.doc p{font-size:16px}}
+.actions{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:24px}
+.actions .jump{margin:0}
+.get{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:white;font-weight:700;font-size:16px;line-height:1.35;padding:11px 18px;border-radius:14px;text-decoration:none;min-height:50px}
+.get img{border-radius:7px;flex-shrink:0}
+.get:hover{background:#304339}
+.conditions{display:block;color:var(--gray);font-size:14px;margin-top:10px;line-height:1.5}
+.lessons{padding:48px 0 0}
+.lessons h2{font-size:clamp(27px,3vw,42px);line-height:1.2;letter-spacing:-.035em;margin-bottom:24px}
+.lessons a{display:flex;gap:20px;align-items:center;text-decoration:none;font:650 clamp(17px,1.7vw,22px)/1.4 var(--display);padding:19px 5px;border-top:1px solid var(--rule)}
+.lessons a:last-child{border-bottom:1px solid var(--rule)}
+.lessons small{font:600 14px var(--mono);color:#486442}
+.lessons a:after{content:'→';margin-left:auto}
+.lessons a:hover{background:#e8eedc}
+.doc .lede{font-weight:500;color:var(--ink);font-size:clamp(18px,2.3vw,22px);line-height:1.6}
+.doc .deck{margin:30px auto 0}
+.doc .deck h2{margin:0;padding:0;border:0}
+.doc .deck p{color:#e6e9dc;font-size:14px;line-height:1.5}
+.doc .resources{padding:16px 0 0;font-size:15px;display:flex;flex-wrap:wrap;gap:8px 20px}
+.doc .lesson-cta{padding:28px 0 0;margin-top:34px;border-top:1px solid var(--rule)}
+.doc .lessons{padding-top:32px}
+.doc .lessons h2{border:0;padding:0;margin-top:0}
+.doc .lessons a{font-size:17px}
+.sample{display:inline-block;margin:18px 0 0;font-weight:650;background:var(--lime);border-radius:10px;padding:10px 15px;text-decoration:none}
+@media(max-width:540px){.actions{margin-top:18px}.lessons a{gap:10px}.doc .deck h2{font-size:16px}.doc .deck p{font-size:13px}.get{font-size:15px;padding:10px 14px}.lessons{padding-top:32px}}

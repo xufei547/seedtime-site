@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AUv3 MIDI エフェクトから音が出ないときは？ | BarPick</title><meta name="description" content="BarPick が送る MIDI ノートをドラム音源で鳴らします。AUv3 MIDI エフェクト、MIDI 出力、トランスポート同期に対応したホストが必要です。">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/barpick/ja/auv3-midi-effect/">
+<link rel="alternate" hreflang="en" href="https://xufei547.github.io/seedtime-site/barpick/auv3-midi-effect/">
+<link rel="alternate" hreflang="zh-Hans" href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/auv3-midi-effect/">
+<link rel="alternate" hreflang="zh-Hant" href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/auv3-midi-effect/">
+<link rel="alternate" hreflang="ja" href="https://xufei547.github.io/seedtime-site/barpick/ja/auv3-midi-effect/">
+<link rel="alternate" hreflang="x-default" href="https://xufei547.github.io/seedtime-site/barpick/auv3-midi-effect/">
+<meta property="og:type" content="article"><meta property="og:title" content="AUv3 MIDI エフェクトから音が出ないときは？ | BarPick">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/barpick/ja/auv3-midi-effect/"><meta property="og:description" content="BarPick が送る MIDI ノートをドラム音源で鳴らします。AUv3 MIDI エフェクト、MIDI 出力、トランスポート同期に対応したホストが必要です。">
+<meta property="og:image" content="https://xufei547.github.io/seedtime-site/barpick/media/panel-ja.png">
+<link rel="stylesheet" href="../../site.css"><link rel="icon" type="image/png" href="../../media/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "url": "https://xufei547.github.io/seedtime-site/barpick/ja/auv3-midi-effect/", "headline": "AUv3 MIDI エフェクトから音が出ないときは？", "description": "BarPick が送る MIDI ノートをドラム音源で鳴らします。AUv3 MIDI エフェクト、MIDI 出力、トランスポート同期に対応したホストが必要です。", "inLanguage": "ja", "author": {"@type": "Person", "name": "Fei Xu"}, "about": {"@type": "SoftwareApplication", "name": "BarPick MIDI Drum Fills", "url": "https://xufei547.github.io/seedtime-site/barpick/ja/", "downloadUrl": "https://apps.apple.com/app/id6846441861"}, "image": "https://xufei547.github.io/seedtime-site/barpick/media/panel-ja.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": "https://xufei547.github.io/seedtime-site/barpick/ja/auv3-midi-effect/", "citation": ["https://download.steinberg.net/downloads_software/Cubasis/Cubasis_3_Web_Help/EF_Midifx.html"]}</script>
+</head><body id="top"><header class="frame">
+  <div class="lockup"><svg viewBox="0 0 44 42" width="39" height="39" aria-hidden="true">
+    <path d="M3 19v4m7-12v20m8-28v36m8-25v14m8-21v28m7-17v6"/></svg>BarPick</div>
+  <nav aria-label="言語"><a href="https://xufei547.github.io/seedtime-site/barpick/auv3-midi-effect/" hreflang="en" lang="en">English</a><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/auv3-midi-effect/" hreflang="zh-Hans" lang="zh-Hans">简中</a><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/auv3-midi-effect/" hreflang="zh-Hant" lang="zh-Hant">繁中</a><a href="https://xufei547.github.io/seedtime-site/barpick/ja/auv3-midi-effect/" hreflang="ja" lang="ja" aria-current="page">日本語</a></nav>
+</header>
+<main><article class="frame doc">
+<a href="../#listen" class="back">← 2 つのフィルを聴く</a>
+<h1>AUv3 MIDI エフェクトから音が出ないときは？</h1><p class="lede">BarPick が送る MIDI ノートをドラム音源で鳴らします。AUv3 MIDI エフェクト、MIDI 出力、トランスポート同期に対応したホストが必要です。</p>
+<h2>空の音源トラックで試す</h2><p>4/4 拍子のプロジェクトに空の音源トラックを作り、GM 対応のドラムキットを選びます。手で 1 音鳴らして確認し、音源の前の MIDI エフェクト欄に BarPick を追加して、ホスト側で再生します。</p>
+<h2>無音や二重発音を切り分ける</h2><p>エフェクトが有効で、出力先がドラム音源になっているか確認します。二重に鳴る場合は既存の MIDI リージョンをミュートし、同じ音源への経路が重複していないか調べます。まず内蔵ビートで試してから、手持ちの素材のノート割り当てを確認します。</p>
+<h2>生成したノートを録音できる？</h2><p>録音機能はホストによって異なります。Cubasis のマニュアルには Rec to Track の説明があります。BarPick から Cubasis への録音は実機で未検証です。ノートを編集するには単体アプリから MIDI を書き出し、ドラムトラックに読み込む方法もあります。</p>
+<div class="resources"><b>参考資料</b><a href="https://download.steinberg.net/downloads_software/Cubasis/Cubasis_3_Web_Help/EF_Midifx.html">Steinberg · Cubasis MIDI Effects</a></div>
+<div class="lesson-cta"><a class="get" href="https://apps.apple.com/app/id6846441861"><img src="../../media/icon.png" width="30" height="30" alt="">App Store でダウンロード</a><small class="conditions">ダウンロードは無料です。Pro は任意のサブスクリプションです。</small></div>
+<section class="lessons" id="lessons"><h2>関連ガイド</h2><a href="https://xufei547.github.io/seedtime-site/barpick/ja/midi-drum-fills/"><small>01</small>iPhone・iPad で MIDI ドラムのフィルを聴き比べるには？</a><a href="https://xufei547.github.io/seedtime-site/barpick/ja/garageband-midi-drums/"><small>02</small>iPhone・iPad の GarageBand に MIDI ドラムを読み込むには？</a></section>
+</article></main>
+<footer class="frame"><div><strong>BarPick</strong> <span>Fei Xu · 2026-12-15</span><div class="footlinks"><a href="../">2 つのフィルを聴く</a><a href="../support/">サポート</a><a href="../privacy/">プライバシーポリシー</a></div></div></footer>
+</body></html>

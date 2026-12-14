@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>为什么 AUv3 MIDI 效果器没有声音？ | BarPick</title><meta name="description" content="BarPick 发送 MIDI 音符，鼓组负责发声。宿主需要支持 AUv3 MIDI 效果器、MIDI 输出和播放同步。">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/auv3-midi-effect/">
+<link rel="alternate" hreflang="en" href="https://xufei547.github.io/seedtime-site/barpick/auv3-midi-effect/">
+<link rel="alternate" hreflang="zh-Hans" href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/auv3-midi-effect/">
+<link rel="alternate" hreflang="zh-Hant" href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/auv3-midi-effect/">
+<link rel="alternate" hreflang="ja" href="https://xufei547.github.io/seedtime-site/barpick/ja/auv3-midi-effect/">
+<link rel="alternate" hreflang="x-default" href="https://xufei547.github.io/seedtime-site/barpick/auv3-midi-effect/">
+<meta property="og:type" content="article"><meta property="og:title" content="为什么 AUv3 MIDI 效果器没有声音？ | BarPick">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/auv3-midi-effect/"><meta property="og:description" content="BarPick 发送 MIDI 音符，鼓组负责发声。宿主需要支持 AUv3 MIDI 效果器、MIDI 输出和播放同步。">
+<meta property="og:image" content="https://xufei547.github.io/seedtime-site/barpick/media/panel-zh-Hans.png">
+<link rel="stylesheet" href="../../site.css"><link rel="icon" type="image/png" href="../../media/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "url": "https://xufei547.github.io/seedtime-site/barpick/zh-Hans/auv3-midi-effect/", "headline": "为什么 AUv3 MIDI 效果器没有声音？", "description": "BarPick 发送 MIDI 音符，鼓组负责发声。宿主需要支持 AUv3 MIDI 效果器、MIDI 输出和播放同步。", "inLanguage": "zh-Hans", "author": {"@type": "Person", "name": "Fei Xu"}, "about": {"@type": "SoftwareApplication", "name": "BarPick MIDI Drum Fills", "url": "https://xufei547.github.io/seedtime-site/barpick/zh-Hans/", "downloadUrl": "https://apps.apple.com/app/id6846441861"}, "image": "https://xufei547.github.io/seedtime-site/barpick/media/panel-zh-Hans.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": "https://xufei547.github.io/seedtime-site/barpick/zh-Hans/auv3-midi-effect/", "citation": ["https://download.steinberg.net/downloads_software/Cubasis/Cubasis_3_Web_Help/EF_Midifx.html"]}</script>
+</head><body id="top"><header class="frame">
+  <div class="lockup"><svg viewBox="0 0 44 42" width="39" height="39" aria-hidden="true">
+    <path d="M3 19v4m7-12v20m8-28v36m8-25v14m8-21v28m7-17v6"/></svg>BarPick</div>
+  <nav aria-label="语言"><a href="https://xufei547.github.io/seedtime-site/barpick/auv3-midi-effect/" hreflang="en" lang="en">English</a><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/auv3-midi-effect/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简中</a><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/auv3-midi-effect/" hreflang="zh-Hant" lang="zh-Hant">繁中</a><a href="https://xufei547.github.io/seedtime-site/barpick/ja/auv3-midi-effect/" hreflang="ja" lang="ja">日本語</a></nav>
+</header>
+<main><article class="frame doc">
+<a href="../#listen" class="back">← 试听两段鼓花</a>
+<h1>为什么 AUv3 MIDI 效果器没有声音？</h1><p class="lede">BarPick 发送 MIDI 音符，鼓组负责发声。宿主需要支持 AUv3 MIDI 效果器、MIDI 输出和播放同步。</p>
+<h2>从一条空轨开始</h2><p>在 4/4 拍工程里建一条空乐器轨，选择兼容 GM 的鼓组。先敲一下确认有声。把 BarPick 加到乐器前面的 MIDI 效果器位置，再启动宿主播放。</p>
+<h2>没有声音或鼓点重叠怎么办？</h2><p>确认效果器已启用，鼓组能收到它发出的音符。如果同一拍响两次，先静音已有 MIDI 片段，再检查有没有第二条线路也在驱动鼓组。先用内置节奏排查，再检查自己的文件映射。</p>
+<h2>可以把插件的音符录回轨道吗？</h2><p>这取决于宿主。Cubasis 手册介绍了 Rec to Track。我们尚未在 Cubasis 真机验证 BarPick 录回。要编辑音符，可以从独立版导出 MIDI，再导入鼓轨。</p>
+<div class="resources"><b>参考资料</b><a href="https://download.steinberg.net/downloads_software/Cubasis/Cubasis_3_Web_Help/EF_Midifx.html">Steinberg · Cubasis MIDI Effects</a></div>
+<div class="lesson-cta"><a class="get" href="https://apps.apple.com/app/id6846441861"><img src="../../media/icon.png" width="30" height="30" alt="">前往 App Store 下载</a><small class="conditions">免费下载，可选订阅 Pro。中国大陆商店暂不提供。</small></div>
+<section class="lessons" id="lessons"><h2>相关教程</h2><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/midi-drum-fills/"><small>01</small>如何用 iPhone 或 iPad 挑选 MIDI 鼓花？</a><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/garageband-midi-drums/"><small>02</small>如何把 MIDI 鼓点导入 iPhone 或 iPad 的库乐队？</a></section>
+</article></main>
+<footer class="frame"><div><strong>BarPick</strong> <span>Fei Xu · 2026-12-15</span><div class="footlinks"><a href="../">试听两段鼓花</a><a href="../support/">使用帮助</a><a href="../privacy/">隐私政策</a></div></div></footer>
+</body></html>

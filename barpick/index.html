@@ -20,7 +20,7 @@
 <meta property="og:image" content="https://xufei547.github.io/seedtime-site/barpick/media/icon.png">
 <link rel="icon" type="image/png" href="media/icon.png">
 <link rel="stylesheet" href="site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "BarPick", "url": "https://xufei547.github.io/seedtime-site/barpick/", "inLanguage": "en", "operatingSystem": ["iOS 17 or later", "iPadOS 17 or later"], "applicationCategory": "MultimediaApplication", "screenshot": "https://xufei547.github.io/seedtime-site/barpick/media/panel-en.png", "description": "Preview your own MIDI drum files on iPad or iPhone. BarPick plays the fill in bar four, then the first bar of the groove. Hear the transition in five seconds.", "image": "https://xufei547.github.io/seedtime-site/barpick/media/icon.png", "author": {"@type": "Person", "name": "Fei Xu"}, "softwareHelp": "https://xufei547.github.io/seedtime-site/barpick/support/", "applicationSubCategory": "MIDI", "featureList": ["Standard MIDI", "AUv3", "4/4", "96 BPM"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "BarPick MIDI Drum Fills", "url": "https://xufei547.github.io/seedtime-site/barpick/", "inLanguage": "en", "operatingSystem": ["iOS 17 or later", "iPadOS 17 or later"], "applicationCategory": "MultimediaApplication", "screenshot": "https://xufei547.github.io/seedtime-site/barpick/media/panel-en.png", "description": "Preview your own MIDI drum files on iPad or iPhone. BarPick plays the fill in bar four, then the first bar of the groove. Hear the transition in five seconds.", "image": "https://xufei547.github.io/seedtime-site/barpick/media/icon.png", "author": {"@type": "Person", "name": "Fei Xu"}, "softwareHelp": "https://xufei547.github.io/seedtime-site/barpick/support/", "applicationSubCategory": "MIDI", "featureList": ["Standard MIDI", "AUv3", "4/4", "96 BPM"], "alternateName": "BarPick", "downloadUrl": "https://apps.apple.com/app/id6846441861", "installUrl": "https://apps.apple.com/app/id6846441861", "softwareVersion": "1.0", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://apps.apple.com/app/id6846441861"}}</script>
 <script src="play.js" defer></script>
 </head>
 <body id="top">
@@ -32,10 +32,10 @@
 <main>
  <section class="hero frame">
   <div class="intro">
-    <div class="label"><i></i>iPhone &amp; iPad <span>/</span> App in development</div>
+    <div class="label"><i></i>iPhone &amp; iPad <span>/</span> Now available</div>
     <h1>Which drum fill<br><em>fits your beat?</em></h1>
     <p>Preview your own MIDI drum files on iPad or iPhone. BarPick plays the fill in bar four, then the first bar of the groove. Hear the transition in five seconds.</p>
-    <a class="jump" href="#guide">Using BarPick <span aria-hidden="true">↓</span></a>
+    <div class="actions"><a class="get" href="https://apps.apple.com/app/id6846441861"><img src="media/icon.png" width="30" height="30" alt="">Download on the App Store</a><a class="jump" href="#guide">Using BarPick <span aria-hidden="true">↓</span></a></div><small class="conditions">Free to download. Optional Pro subscription.</small>
   </div>
   <section class="deck" aria-labelledby="listen">
     <div class="deckTitle"><h2 id="listen">Compare two fills</h2><span>96 BPM&nbsp; / &nbsp;4/4</span></div>
@@ -83,6 +83,7 @@
     </div>
   </div>
  </section>
+ <section class="frame lessons" id="lessons"><h2>Drum MIDI guides</h2><a href="https://xufei547.github.io/seedtime-site/barpick/midi-drum-fills/"><small>01</small>How to compare MIDI drum fills on iPhone and iPad</a><a href="https://xufei547.github.io/seedtime-site/barpick/garageband-midi-drums/"><small>02</small>How to import MIDI drums into GarageBand on iPhone or iPad</a><a href="https://xufei547.github.io/seedtime-site/barpick/auv3-midi-effect/"><small>03</small>Why is my AUv3 MIDI effect silent?</a></section>
  <section class="frame faq">
   <h2>Before you import</h2>
   <div><h3>Can I change individual notes?</h3><p>Yes, in a DAW. Try the Snare Lift MIDI above. In LMMS 1.3.0-alpha.2 on Mac, we changed the last snare velocity from 121 to 67. All 57 other hits matched on the return trip. This test covered file exchange only.</p></div><div><h3>Can I use my song’s tempo?</h3><p>For an existing song, export without tempo and check the project tempo after import. The standalone app previews at 96 BPM. For a new project, you can include that tempo, as both sample files do.</p></div><div><h3>Which drum files work?</h3><p>Standard MIDI files in 4/4, format 0 or 1, from 1 to 12 bars. Use channel 10 or a single channel and drum notes 35 to 81. Each file can contain up to 768 hits and 256 KB. Exports use short drum notes and omit backing audio.</p></div><div><h3>Do I need an AUv3 host?</h3><p>You can preview and export in the standalone app. The optional AUv3 MIDI effect sends notes only. Use an empty instrument track with a drum kit in a host that supports MIDI effects, transport sync and MIDI output. Recording depends on the host.</p></div>
@@ -90,6 +91,6 @@
  </section>
 </main>
 <footer class="frame"><div><strong>BarPick</strong> <span>iOS 17+ &nbsp; / &nbsp; iPadOS 17+</span>
- <p>BarPick is in development for iPhone and iPad. The audio and MIDI samples are available here.</p><div class="footlinks"><a href="support/">Support</a><a href="privacy/">Privacy policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a></div></div><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+ <p>Free to download. Optional Pro subscription.</p><div class="footlinks"><a href="https://apps.apple.com/app/id6846441861">Download on the App Store</a><a href="support/">Support</a><a href="privacy/">Privacy policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a></div></div><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>
