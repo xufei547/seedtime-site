@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html lang="ja"><head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>MIDIを読み込むとドラムのテンポが変わるのはなぜ？ | BarPick</title><meta content="MIDIは拍を基準にノートの位置を記録します。テンポ情報を含めても、DAWが曲のテンポを優先する場合があります。読み込み後にプロジェクトのBPMを確認しましょう。" name="description"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/ja/midi-tempo-after-import/" rel="canonical"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/midi-tempo-after-import/" hreflang="en" rel="alternate"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/midi-tempo-after-import/" hreflang="zh-Hans" rel="alternate"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/midi-tempo-after-import/" hreflang="zh-Hant" rel="alternate"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/ja/midi-tempo-after-import/" hreflang="ja" rel="alternate"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/midi-tempo-after-import/" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/><meta content="MIDIを読み込むとドラムのテンポが変わるのはなぜ？ | BarPick" property="og:title"/>
+<meta content="https://xufei547.github.io/seedtime-site/barpick/ja/midi-tempo-after-import/" property="og:url"/><meta content="MIDIは拍を基準にノートの位置を記録します。テンポ情報を含めても、DAWが曲のテンポを優先する場合があります。読み込み後にプロジェクトのBPMを確認しましょう。" property="og:description"/>
+<meta content="https://xufei547.github.io/seedtime-site/barpick/media/panel-ja.png" property="og:image"/>
+<link href="../../site.css" rel="stylesheet"/><link href="../../media/icon.png" rel="icon" type="image/png"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "url": "https://xufei547.github.io/seedtime-site/barpick/ja/midi-tempo-after-import/", "headline": "MIDIを読み込むとドラムのテンポが変わるのはなぜ？", "description": "MIDIは拍を基準にノートの位置を記録します。テンポ情報を含めても、DAWが曲のテンポを優先する場合があります。読み込み後にプロジェクトのBPMを確認しましょう。", "inLanguage": "ja", "author": {"@type": "Person", "name": "Fei Xu"}, "about": {"@type": "SoftwareApplication", "name": "BarPick MIDI Drum Fills", "url": "https://xufei547.github.io/seedtime-site/barpick/ja/", "downloadUrl": "https://apps.apple.com/app/id6846441861"}, "image": "https://xufei547.github.io/seedtime-site/barpick/media/panel-ja.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": "https://xufei547.github.io/seedtime-site/barpick/ja/midi-tempo-after-import/"}</script>
+</head><body id="top"><header class="frame">
+<div class="lockup"><svg aria-hidden="true" height="39" viewbox="0 0 44 42" width="39">
+<path d="M3 19v4m7-12v20m8-28v36m8-25v14m8-21v28m7-17v6"></path></svg>BarPick</div>
+<nav aria-label="言語"><a href="https://xufei547.github.io/seedtime-site/barpick/midi-tempo-after-import/" hreflang="en" lang="en">English</a><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/midi-tempo-after-import/" hreflang="zh-Hans" lang="zh-Hans">简中</a><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/midi-tempo-after-import/" hreflang="zh-Hant" lang="zh-Hant">繁中</a><a aria-current="page" href="https://xufei547.github.io/seedtime-site/barpick/ja/midi-tempo-after-import/" hreflang="ja" lang="ja">日本語</a></nav>
+</header>
+<main><article class="frame doc">
+<a class="back" href="../#listen">← 2 つのフィルを聴く</a>
+<h1>MIDIを読み込むとドラムのテンポが変わるのはなぜ？</h1><p class="lede">MIDIは拍を基準にノートの位置を記録します。テンポ情報を含めても、DAWが曲のテンポを優先する場合があります。読み込み後にプロジェクトのBPMを確認しましょう。</p>
+
+
+
+
+<h2>同じフィルを2つのテンポで聴く</h2><p>ビートが戻る瞬間のキックに注目してください。試聴は4小節目から1小節目に戻ります。どちらのMIDIも4小節、58音で、違いはテンポ情報だけです。伴奏は試聴音声にのみ入っています。</p><div class="ab11"><div><b>96 BPM</b><small>ビートが戻る位置 · 2.50 s</small><audio aria-label="Snare Lift 96 BPM" controls="" preload="metadata" src="https://xufei547.github.io/seedtime-site/barpick/media/Snare-96.wav"></audio><a download="" href="https://xufei547.github.io/seedtime-site/barpick/media/BarPick-snare-96.mid">↓ MIDIを保存 · 96 BPM</a></div><div><b>137 BPM</b><small>ビートが戻る位置 · 1.75 s</small><audio aria-label="Snare Lift 137 BPM" controls="" preload="metadata" src="https://xufei547.github.io/seedtime-site/barpick/media/Snare-137.wav"></audio><a download="" href="https://xufei547.github.io/seedtime-site/barpick/media/BarPick-snare-137.mid">↓ MIDIを保存 · 137 BPM</a></div></div><h2>どちらを書き出せばいい？</h2><p>作業中の曲には「テンポを含めない」を選び、曲のBPMを確認します。新しい曲には試聴テンポを含められます。反映されない場合はDAWで設定してください。</p><a class="sample" download="" href="https://xufei547.github.io/seedtime-site/barpick/media/BarPick-snare-project.mid">↓ 曲のテンポで使うMIDI</a><h2>DAWで実際に試した結果</h2><p>Mac版LMMS 1.3.0-alpha.2の空のプロジェクトにそれぞれ読み込むと、テンポなしのファイルは100 BPM、137 BPM入りは137 BPMになりました。再度書き出した58音の位置、音程、ベロシティは一致しました。ほかのホストでは挙動が異なる場合があります。</p><aside class="bp11"><b>BarPick 1.1 予告 · 近日公開</b><p>現行の1.0は96 BPMで試聴します。1.1では40〜240 BPMに調整でき、お気に入りは最大64件保存できます。復元をオンにすると最近使った20件も確認できます。対応アプリへのドラッグではテンポを含めません。AUv3はホストに同期します。</p></aside><a class="packlink" href="https://xufei547.github.io/seedtime-site/barpick/ja/free-midi-drum-fills/">無料 MIDI ドラムフィル 10 選 <span aria-hidden="true">→</span></a><div class="lesson-cta"><a class="get" href="https://apps.apple.com/app/id6846441861"><img alt="" height="30" src="../../media/icon.png" width="30"/>App Store でダウンロード</a><small class="conditions">ダウンロードは無料です。Pro は任意のサブスクリプションです。</small></div>
+<section class="lessons" id="lessons"><h2>関連ガイド</h2><a href="https://xufei547.github.io/seedtime-site/barpick/ja/midi-drum-fills/"><small>01</small>iPhone・iPad で MIDI ドラムのフィルを聴き比べるには？</a><a href="https://xufei547.github.io/seedtime-site/barpick/ja/garageband-midi-drums/"><small>02</small>ファイルを選び、GarageBandの中でドラッグ</a><a href="https://xufei547.github.io/seedtime-site/barpick/ja/auv3-midi-effect/"><small>03</small>AUv3 MIDI エフェクトから音が出ないときは？</a></section>
+</article></main>
+<footer class="frame"><div><strong>BarPick</strong> <span>Fei Xu · 2026-12-15</span><div class="footlinks"><a href="../">2 つのフィルを聴く</a><a href="../support/">サポート</a><a href="../privacy/">プライバシーポリシー</a></div></div></footer>
+<script defer="" src="https://xufei547.github.io/seedtime-site/barpick/tempo.js"></script></body></html>
+

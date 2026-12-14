@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>為什麼 MIDI 過門匯入後速度變了？ | BarPick</title><meta content="MIDI 依拍點記錄音符，檔案也能包含速度資訊。編曲軟體可能沿用專案的速度。匯入後請查看專案的 BPM，尤其是新專案。" name="description"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/midi-tempo-after-import/" rel="canonical"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/midi-tempo-after-import/" hreflang="en" rel="alternate"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/midi-tempo-after-import/" hreflang="zh-Hans" rel="alternate"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/midi-tempo-after-import/" hreflang="zh-Hant" rel="alternate"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/ja/midi-tempo-after-import/" hreflang="ja" rel="alternate"/>
+<link href="https://xufei547.github.io/seedtime-site/barpick/midi-tempo-after-import/" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/><meta content="為什麼 MIDI 過門匯入後速度變了？ | BarPick" property="og:title"/>
+<meta content="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/midi-tempo-after-import/" property="og:url"/><meta content="MIDI 依拍點記錄音符，檔案也能包含速度資訊。編曲軟體可能沿用專案的速度。匯入後請查看專案的 BPM，尤其是新專案。" property="og:description"/>
+<meta content="https://xufei547.github.io/seedtime-site/barpick/media/panel-zh-Hant.png" property="og:image"/>
+<link href="../../site.css" rel="stylesheet"/><link href="../../media/icon.png" rel="icon" type="image/png"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "url": "https://xufei547.github.io/seedtime-site/barpick/zh-Hant/midi-tempo-after-import/", "headline": "為什麼 MIDI 過門匯入後速度變了？", "description": "MIDI 依拍點記錄音符，檔案也能包含速度資訊。編曲軟體可能沿用專案的速度。匯入後請查看專案的 BPM，尤其是新專案。", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "Fei Xu"}, "about": {"@type": "SoftwareApplication", "name": "BarPick MIDI Drum Fills", "url": "https://xufei547.github.io/seedtime-site/barpick/zh-Hant/", "downloadUrl": "https://apps.apple.com/app/id6846441861"}, "image": "https://xufei547.github.io/seedtime-site/barpick/media/panel-zh-Hant.png", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": "https://xufei547.github.io/seedtime-site/barpick/zh-Hant/midi-tempo-after-import/"}</script>
+</head><body id="top"><header class="frame">
+<div class="lockup"><svg aria-hidden="true" height="39" viewbox="0 0 44 42" width="39">
+<path d="M3 19v4m7-12v20m8-28v36m8-25v14m8-21v28m7-17v6"></path></svg>BarPick</div>
+<nav aria-label="語言"><a href="https://xufei547.github.io/seedtime-site/barpick/midi-tempo-after-import/" hreflang="en" lang="en">English</a><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hans/midi-tempo-after-import/" hreflang="zh-Hans" lang="zh-Hans">简中</a><a aria-current="page" href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/midi-tempo-after-import/" hreflang="zh-Hant" lang="zh-Hant">繁中</a><a href="https://xufei547.github.io/seedtime-site/barpick/ja/midi-tempo-after-import/" hreflang="ja" lang="ja">日本語</a></nav>
+</header>
+<main><article class="frame doc">
+<a class="back" href="../#listen">← 試聽兩段過門</a>
+<h1>為什麼 MIDI 過門匯入後速度變了？</h1><p class="lede">MIDI 依拍點記錄音符，檔案也能包含速度資訊。編曲軟體可能沿用專案的速度。匯入後請查看專案的 BPM，尤其是新專案。</p>
+
+
+
+
+<h2>同一段過門，兩種速度</h2><p>留意節奏回來時的第一下大鼓。試聽播放第 4 小節和接回的第 1 小節。兩份 MIDI 都含四小節、58 次鼓擊，只有速度事件不同。伴奏只出現在試聽音訊。</p><div class="ab11"><div><b>96 BPM</b><small>節奏回來的時間 · 2.50 s</small><audio aria-label="Snare Lift 96 BPM" controls="" preload="metadata" src="https://xufei547.github.io/seedtime-site/barpick/media/Snare-96.wav"></audio><a download="" href="https://xufei547.github.io/seedtime-site/barpick/media/BarPick-snare-96.mid">↓ 下載 MIDI · 96 BPM</a></div><div><b>137 BPM</b><small>節奏回來的時間 · 1.75 s</small><audio aria-label="Snare Lift 137 BPM" controls="" preload="metadata" src="https://xufei547.github.io/seedtime-site/barpick/media/Snare-137.wav"></audio><a download="" href="https://xufei547.github.io/seedtime-site/barpick/media/BarPick-snare-137.mid">↓ 下載 MIDI · 137 BPM</a></div></div><h2>該選哪種匯出方式？</h2><p>在現有歌曲加入鼓軌，選「不寫入速度」，再檢查專案 BPM。新歌曲可寫入試聽速度。如果編曲軟體忽略檔案中的速度，請在專案中手動設定。</p><a class="sample" download="" href="https://xufei547.github.io/seedtime-site/barpick/media/BarPick-snare-project.mid">↓ 跟隨專案速度的 MIDI</a><h2>實際匯入編曲軟體會怎樣？</h2><p>在 Mac 版 LMMS 1.3.0-alpha.2 建立兩個空白專案後，未寫入速度的檔案以 100 BPM 開啟，含 137 BPM 的檔案以 137 BPM 開啟。重新匯出後，58 次鼓擊的位置、音高與力度都相同。其他宿主的處理方式可能不同。</p><aside class="bp11"><b>BarPick 1.1 預告 · 尚未上架</b><p>目前的 1.0 版以 96 BPM 試聽。1.1 版可點選速度調至 40–240 BPM，最多收藏 64 個片段。開啟接續可查看最近 20 個片段。拖到相容 App 時，MIDI 不寫入速度。AUv3 跟隨宿主速度。</p></aside><a class="packlink" href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/free-midi-drum-fills/">10 段免費 MIDI 鼓組過門 <span aria-hidden="true">→</span></a><div class="lesson-cta"><a class="get" href="https://apps.apple.com/app/id6846441861"><img alt="" height="30" src="../../media/icon.png" width="30"/>在 App Store 下載</a><small class="conditions">免費下載，可選擇訂閱 Pro。中國大陸商店暫不提供。</small></div>
+<section class="lessons" id="lessons"><h2>延伸閱讀</h2><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/midi-drum-fills/"><small>01</small>如何在 iPhone 或 iPad 挑選 MIDI 鼓組過門？</a><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/garageband-midi-drums/"><small>02</small>先選檔案，再回 GarageBand 拖移</a><a href="https://xufei547.github.io/seedtime-site/barpick/zh-Hant/auv3-midi-effect/"><small>03</small>AUv3 MIDI 效果器為什麼沒有聲音？</a></section>
+</article></main>
+<footer class="frame"><div><strong>BarPick</strong> <span>Fei Xu · 2026-12-15</span><div class="footlinks"><a href="../">試聽兩段過門</a><a href="../support/">使用說明</a><a href="../privacy/">隱私權政策</a></div></div></footer>
+<script defer="" src="https://xufei547.github.io/seedtime-site/barpick/tempo.js"></script></body></html>
+

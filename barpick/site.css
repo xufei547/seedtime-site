@@ -190,3 +190,15 @@ article.doc{max-width:740px;padding:50px 0 76px;overflow-wrap:anywhere}
 @media(max-width:980px){.introgrid,.packinfo{grid-template-columns:1fr;gap:25px;padding:26px 0}.auditions{padding:20px}.pack{max-width:700px;padding-top:22px}.pack h1{margin:18px 0}.pack .lead{font-size:18px}}
 @media(max-width:500px){.auditions ol{grid-template-columns:1fr}.pack p{font-size:16px}.pack .zip{font-size:15px;padding:14px}.pack h2{font-size:22px}}
 .auditions li{display:block;padding:0;margin:0}.auditions li:before{display:none}.auditions ol{counter-reset:none}.auditions a[aria-current]:after{content:"Ⅱ";margin-left:auto;font:600 13px var(--mono)}
+
+/* BarPick tempo examples */
+.bp11{margin:26px 0;padding:22px 24px;background:#e9f1d5;border-radius:16px}
+.bp11 b{font-size:17px}.doc .bp11 p{margin-top:6px;font-size:16px}
+.compare11 a{display:flex;gap:20px;align-items:center;justify-content:space-between;color:var(--ink);background:var(--lime);border-radius:22px;padding:24px 30px;font:700 22px/1.2 var(--display);text-decoration:none}
+.compare11 strong{margin-left:auto;font-family:var(--mono);white-space:nowrap}.compare11 a:hover{background:#caef63}
+.ab11{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:16px;margin-top:24px}
+.ab11>div{display:grid;gap:14px;padding:24px 18px;background:var(--ink);color:white;border-radius:20px;min-width:0}
+.ab11 b{color:var(--lime);font:700 32px/1 var(--display)}.ab11 small{color:#dbe6da}.ab11 audio{width:100%;min-width:0;height:48px}
+.doc .ab11 a{color:white;font-weight:600;font-size:16px}
+@media(max-width:680px){.compare11 a{display:grid;grid-template-columns:1fr auto;gap:9px;padding:19px;font-size:18px}.compare11 strong{margin-left:0;grid-row:2}.compare11 span:last-child{grid-row:1 / span 2;grid-column:2;font-size:26px}}
+.lessons small{white-space:nowrap;flex-shrink:0}.ab11 small{line-height:1.5}
