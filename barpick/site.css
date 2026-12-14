@@ -175,3 +175,18 @@ article.doc{max-width:740px;padding:50px 0 76px;overflow-wrap:anywhere}
 .doc .lessons a{font-size:17px}
 .sample{display:inline-block;margin:18px 0 0;font-weight:650;background:var(--lime);border-radius:10px;padding:10px 15px;text-decoration:none}
 @media(max-width:540px){.actions{margin-top:18px}.lessons a{gap:10px}.doc .deck h2{font-size:16px}.doc .deck p{font-size:13px}.get{font-size:15px;padding:10px 14px}.lessons{padding-top:32px}}
+.pack{padding:34px 0 70px}.pack .back{font-size:15px;font-weight:600}
+.introgrid,.packinfo{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:5%;padding:42px 0 65px}
+.pack p{line-height:1.65;color:var(--gray)}.pack .lead{font-size:21px;font-weight:650;color:var(--ink);margin-bottom:10px}
+.pack h1{font-size:clamp(40px,5vw,70px);line-height:1.09}
+.zip{display:inline-block;border-radius:14px;font-weight:700;text-decoration:none;background:var(--lime);padding:15px 19px;margin:24px 0 0;border:1px solid #b3cd71}
+.zip:hover{background:#c7f154}.auditions{border-radius:24px;background:#17201c;padding:30px;color:white;min-width:0}.auditions p{color:#d7ddcb;font-size:15px;margin:8px 0 14px}
+.auditions audio{width:100%;display:block;margin:15px 0;color-scheme:dark}
+.auditions ol{display:grid;grid-template-columns:repeat(2,1fr);list-style:none;padding:0;margin:0;gap:0 12px}
+.auditions li{border-top:1px solid #404b40}.auditions a{display:flex;align-items:center;gap:10px;padding:12px 2px;text-decoration:none;font-size:15px;min-height:46px}
+.auditions a span{font:600 13px var(--mono);color:var(--lime)}
+.auditions a[aria-current],.auditions a:hover{background:#314230;color:var(--lime)}
+.packinfo{align-items:start;border-block:1px solid var(--rule);padding:40px 0}.pack h2{line-height:1.25}.packinfo p{margin-top:15px}.packinfo .get{margin-top:20px}
+@media(max-width:980px){.introgrid,.packinfo{grid-template-columns:1fr;gap:25px;padding:26px 0}.auditions{padding:20px}.pack{max-width:700px;padding-top:22px}.pack h1{margin:18px 0}.pack .lead{font-size:18px}}
+@media(max-width:500px){.auditions ol{grid-template-columns:1fr}.pack p{font-size:16px}.pack .zip{font-size:15px;padding:14px}.pack h2{font-size:22px}}
+.auditions li{display:block;padding:0;margin:0}.auditions li:before{display:none}.auditions ol{counter-reset:none}.auditions a[aria-current]:after{content:"Ⅱ";margin-left:auto;font:600 13px var(--mono)}
