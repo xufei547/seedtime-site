@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What to do when a pattern's test square measures wrong</title>
+<meta name="description" content="Why a pattern's test square prints too small or too large, how to measure both sides and work out the percentage, and when printer calibration is the right fix.">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/printfit/pattern-test-square-measures-wrong/">
+<meta property="og:title" content="What to do when a pattern's test square measures wrong">
+<meta property="og:description" content="Why a pattern's test square prints too small or too large, how to measure both sides and work out the percentage, and when printer calibration is the right fix.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/printfit/pattern-test-square-measures-wrong/">
+<style>
+  :root { color-scheme: light dark; --ground: #ECEAE5; --surface: #FFFFFF; --ink: #1B1A18; --ink2: #6A6864; --ink3: #7A7874; --accent: #2F55D4; --fill: #F1F0EC; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #141413; --surface: #1F1F1E; --ink: #F2F0EA; --ink2: #A8A59E; --ink3: #8C8983; --accent: #7A94FF; --fill: #2B2B29; } }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; max-width: 700px; margin: 0 auto; padding: 44px 22px 80px; line-height: 1.68; color: var(--ink); background: var(--ground); -webkit-font-smoothing: antialiased; }
+  nav.top { font-size: 0.9rem; margin-bottom: 26px; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.6em; letter-spacing: -0.02em; }
+  h2 { font-size: 1.12rem; margin-top: 2em; margin-bottom: 0.4em; }
+  .answer { font-size: 1.08rem; }
+  a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+  ol, ul { padding-left: 1.2em; } li { margin: 0.4em 0; }
+  .get { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 32px; display: flex; align-items: center; gap: 14px; }
+  .get img { width: 48px; height: 48px; border-radius: 11px; flex: 0 0 auto; }
+  .more { background: var(--surface); border-radius: 14px; padding: 14px 20px; margin-top: 16px; }
+  .more ul { margin: 0.3em 0 0; }
+  footer { margin-top: 48px; font-size: 0.85rem; color: var(--ink3); }
+</style>
+</head>
+<body>
+<nav class="top"><a href="../">← Printfit</a></nav>
+<article>
+<h1>What to do when a pattern's test square measures wrong</h1>
+<p class="answer">If the test square is off by several percent, the print dialog almost certainly scaled the page. Turn off Fit to Page, choose 100% or Actual Size, check the paper size and print the square again. Only a small error that stays after that, a percent or two, is the printer itself.</p>
+<h2>1. Measure the square on both sides</h2>
+<p>The pattern says what the square should measure, often 1 in, 2 in, 5 cm or 10 cm. Use a steel ruler and line the zero up with the edge of the line, not the end of the ruler.</p>
+<p>Measure across the sheet and down it, from the same edge of the printed line each time. Write both numbers down.</p>
+<h2>2. Work out the percentage</h2>
+<p>Divide what you measured by what it should be, and multiply by 100. A 10 cm square that measures 97 mm is printing at 97%. A 1 in square is too small to show an error under about 2% with an ordinary ruler, so if the pattern has a larger square, use that one.</p>
+<h2>3. Match the error to the cause</h2>
+<ul>
+<li><strong>Several percent small, the same both ways</strong>: the print dialog scaled the page to fit inside the printer's margins. This is the most common cause. Turn off Fit to Page, Shrink to fit or Scale to Fit, and set 100% or Actual Size.</li>
+<li><strong>About 94% or 97%, the same both ways</strong>: the wrong paper size is selected. An A4 pattern printed on Letter paper scales to about 94%, and a Letter pattern on A4 to about 97%. Set the dialog to the paper in the tray, and to the paper the pattern was made for if you have it.</li>
+<li><strong>A percent or two, sometimes in one direction only</strong>: the dialog is right and the printer runs slightly small or large. This is the case calibration is for.</li>
+</ul>
+<p>Change one setting at a time and print the square page again, not the whole pattern.</p>
+<h2>4. When calibration is the right fix</h2>
+<p>Calibrate only once the dialog is at 100% and the error is small and repeats the same way on every print. In Printfit, open Printing help with the ? button, choose <strong>Printer calibration</strong> and <strong>Export calibration page</strong>. Print it at 100%, measure ruler <strong>A · Along the short edge</strong> and ruler <strong>B · Along the long edge</strong> in mm, type both and tap <strong>Save calibration</strong>. Printfit then scales its exports separately in each direction.</p>
+<p>Calibration is the wrong fix when the error is large. If a measurement is more than 10% off, Printfit asks you to check the dialog and measure again. It cannot fix an error that changes from sheet to sheet either. Calibration belongs to the app, so calibrate again after switching printers.</p>
+<h2>5. Print the pattern through Printfit</h2>
+<p>Calibration only applies to what Printfit exports. Add the pattern from inside Printfit with <strong>Add a PDF at its true size</strong>, choose <strong>Pages to print</strong>, print the test square page first and measure it again before printing the rest.</p>
+</article>
+<div class="get"><img src="../icon.png" alt="Printfit app icon" width="48" height="48"><div><a href="https://apps.apple.com/app/id6814191486"><strong>Printfit on the App Store</strong></a><br>Free to download. iPhone and iPad.</div></div>
+<div class="more"><strong>Related</strong>
+  <ul>
+    <li><a href="../print-sewing-pattern-piece-at-100/">How to print a pattern piece at true size and check it</a></li>
+    <li><a href="../printer-accurate-one-direction-only/">What to do when your printer is accurate in one direction but not the other</a></li>
+    <li><a href="../check-if-printer-prints-true-to-size/">How to check whether your printer prints true to size</a></li>
+    <li><a href="../">Printfit help and questions</a></li>
+  </ul>
+</div>
+<footer><a href="../privacy.html">Privacy Policy</a> · <a href="../../">Other apps</a><br>Printfit is made by Fei Xu. Photo layout and PDF export run on your device.</footer>
+</body>
+</html>
