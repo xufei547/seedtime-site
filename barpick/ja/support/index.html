@@ -30,14 +30,17 @@
 <p>MIDI エフェクトに対応したホストで、4/4拍子の空の音源トラックにドラムキットを設定します。BarPick を読み込み、ミュートを解除してホスト側で再生します。プラグインは生成したノートだけを送信します。</p>
 <h2>書き出し</h2>
 <p>「ループ」はクリップ全体の1〜12小節、「4小節目」は4小節を書き出します。ドラムは短いノートになり、音色、コントローラ、他の楽器は含まれません。録音できない場合は MIDI をドラムトラックに読み込んでください。単体アプリでは既存の曲に「テンポを含めない」、新規の曲には「96 BPM を含める」を選べます。読み込み後にテンポとドラムキットを確認してください。</p>
+<h2>読み込み後のテンポ</h2>
+<p>初期設定の試聴テンポは96 BPMで、テンポをタップして変更できます。既存の曲にはテンポなしで、新規の曲には試聴テンポを含めて保存できます。読み込み後に曲のテンポを確認してください。</p>
 <h2>対応ファイル</h2>
-<p>1.0の試聴は96 BPMです。既存の曲にはテンポなしで、新規の曲には96 BPMを含めて保存できます。読み込み後に曲のテンポを確認してください。</p>
+<p>4/4拍子、1〜12小節の標準 MIDI フォーマット 0 と 1 に対応します。チャンネル10または単一チャンネルで、ノート番号は 35〜81 です。1ファイルにつき最大768音、256 KB まで。</p>
 <h2>前回の選択</h2>
 <p>単体アプリでは確定した組み合わせを保存します。消去するには、ヘルプの「前回の組み合わせを復元」をオフにします。フォルダは選び直してください。プラグインの設定はホストのプロジェクトに保存されます。</p>
-<h2>サブスクリプション</h2>
-<p>1.0では前回の選択を復元できます。クイックガイドで復元をオフにすると前回の選択が消去されます。</p>
-<aside class="bp11"><b>BarPick 1.1 予告 · 近日公開</b><p>現行の1.0は96 BPMで試聴します。1.1では40〜240 BPMに調整でき、お気に入りは最大64件保存できます。復元をオンにすると最近使った20件も確認できます。対応アプリへのドラッグではテンポを含めません。AUv3はホストに同期します。</p></aside><p><a href="https://xufei547.github.io/seedtime-site/barpick/ja/midi-tempo-after-import/">MIDIを読み込むとドラムのテンポが変わるのはなぜ？</a></p><h2>ファイルをドラッグできないときは？</h2><p>曲のセクションの長さを「自動」にします。トラック表示でループブラウザを開き「ファイル」を選択。「ファイル」アプリで.midをタップし、GarageBandの一覧に戻ってから横にドラッグします。ドラムトラックの1小節目に置いてください。</p><p><a href="https://xufei547.github.io/seedtime-site/barpick/ja/garageband-midi-drums/">ファイルを選び、GarageBandの中でドラッグ</a></p><h2>無料で試せる機能は？</h2><p>無料版ではデモを試聴でき、自分のクリップを一度に10件まで比較し、自分の MIDI を1回書き出せます。月額の BarPick Pro は単体アプリのフォルダ全体の検索と回数無制限の書き出しに対応します。対象の方は Apple の確認画面で3日間の無料体験を開始できます。無料体験終了後は確認画面に表示される月額で自動更新されます。初回課金を避けるには終了の24時間前までに Apple のサブスクリプション設定で解約してください。無料体験の対象外の場合は確認時に課金されます。</p><p><a href="https://apps.apple.com/account/subscriptions">登録の管理</a></p>
+<p>前回の選択を復元できます。クイックガイドで復元をオフにすると前回の選択が消去されます。</p>
+<h2>購入</h2>
+<p>単体アプリの「読み込む」内の「BarPick Pro · 買い切り」から購入や復元ができます。お支払いは一度だけで、自動更新はありません。以前のバージョンで登録したサブスクリプションが有効な間は Pro をそのまま使えます。同じ画面の「サブスクリプションを管理」または Apple のサブスクリプション設定で確認、解約できます。</p>
+<aside class="bp11"><b>テンポ、お気に入り、履歴</b><p>初期設定は96 BPMです。テンポをタップすると40〜240 BPMに調整できます。お気に入りは最大64件保存できます。復元をオンにすると最近使った20件も確認できます。対応アプリへのドラッグではテンポを含めません。AUv3はホストに同期します。</p></aside><p><a href="https://xufei547.github.io/seedtime-site/barpick/ja/midi-tempo-after-import/">MIDIを読み込むとドラムのテンポが変わるのはなぜ？</a></p><h2>ファイルをドラッグできないときは？</h2><p>曲のセクションの長さを「自動」にします。トラック表示でループブラウザを開き「ファイル」を選択。「ファイル」アプリで.midをタップし、GarageBandの一覧に戻ってから横にドラッグします。ドラムトラックの1小節目に置いてください。</p><p><a href="https://xufei547.github.io/seedtime-site/barpick/ja/garageband-midi-drums/">ファイルを選び、GarageBandの中でドラッグ</a></p><h2>無料で試せる機能は？</h2><p>無料版ではデモを試聴でき、自分のクリップを一度に10件まで比較し、自分の MIDI を1回書き出せます。BarPick Pro は単体アプリの買い切りです。サブスクリプションではありません。自分のクリップを一度に11件以上比較でき、フォルダごとに最大4,096件の MIDI ファイルを検索し、何度でも書き出せます。お支払いは Apple の確認画面に表示された価格で一度だけで、自動更新はありません。</p><p><a href="https://apps.apple.com/account/subscriptions">以前のバージョンのサブスクリプションを管理</a></p>
 <section class="lessons" id="lessons"><h2>MIDI ドラムの使い方</h2><a href="https://xufei547.github.io/seedtime-site/barpick/ja/midi-drum-fills/"><small>01</small>iPhone・iPad で MIDI ドラムのフィルを聴き比べるには？</a><a href="https://xufei547.github.io/seedtime-site/barpick/ja/garageband-midi-drums/"><small>02</small>iPhone・iPad の GarageBand に MIDI ドラムを読み込むには？</a><a href="https://xufei547.github.io/seedtime-site/barpick/ja/auv3-midi-effect/"><small>03</small>AUv3 MIDI エフェクトから音が出ないときは？</a><a href="https://xufei547.github.io/seedtime-site/barpick/ja/midi-tempo-after-import/"><small>04</small>MIDIを読み込むとドラムのテンポが変わるのはなぜ？</a></section></article></main>
-<footer class="frame"><div><strong>BarPick</strong><span>Fei Xu</span><p>ダウンロードは無料です。Pro は任意のサブスクリプションです。</p><div class="footlinks"><a href="https://apps.apple.com/app/id6846441861">App Store でダウンロード</a><a href="../">MIDIを試聴</a> <a href="../privacy/">プライバシーポリシー</a> <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約</a></div></div></footer>
+<footer class="frame"><div><strong>BarPick</strong><span>Fei Xu</span><p>ダウンロードは無料です。Pro は任意の買い切りです。</p><div class="footlinks"><a href="https://apps.apple.com/app/id6846441861">App Store でダウンロード</a><a href="../">MIDIを試聴</a> <a href="../privacy/">プライバシーポリシー</a> <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約</a></div></div></footer>
 </body></html>
 
