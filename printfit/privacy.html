@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Printfit — Privacy Policy</title>
-<meta name="description" content="Printfit has no account and no tracking. Photo layout and PDF export run on your device. One optional, anonymous question is the only thing it ever sends.">
+<meta name="description" content="Printfit has no account and no tracking. Photo layout and PDF export run on your device. What it sends, an optional answer and a few anonymous counts, carries no name and no photos.">
 <style>
   :root {
     color-scheme: light dark;
@@ -35,54 +35,75 @@
 <body>
 
 <h1>Printfit — Privacy Policy</h1>
-<p class="updated">Updated December 2026</p>
+<p class="updated">Updated December 28, 2026</p>
 
 <div class="intro">
 Your photos are laid out and turned into a PDF on your device, and they stay there. There is no account, no sign-in, no ads and no tracking.
-From version 1.6, Printfit asks one optional question, once. If you answer, the answer is sent without your name. If you skip it, Printfit sends nothing.
+Printfit sends two kinds of anonymous record, both described below. One is your answer to a single optional question, if you choose to answer it. The other, from version 1.9, is a handful of counts that tell us how far people get before they stop, such as “used the three free exports”. Printfit puts no name, photo or device identifier in either. The counts are on unless you turn them off, which you can do at any time in Printing help.
 </div>
 
 <h2>What we collect</h2>
-<p>One thing, and only if you answer it. On the page that appears after an export, Printfit 1.6 and later asks <em>What is this print for?</em> You can tap an answer or close the question. Once you do either, it never comes back.</p>
-<p>If you tap an answer, Printfit sends one record with:</p>
+<p>Two things: an answer, only if you give one, and a few anonymous counts.</p>
+<p><strong>The question (from version 1.6)</strong></p>
+<p>On the page that appears after an export, Printfit 1.6 and later asks <em>What is this print for?</em> You can tap an answer or close the question. Once you do either, it does not come back on that installation.</p>
+<p>If you answer, Printfit sends one record with:</p>
 <ul>
-  <li>the answer you tapped (for example “Frame or album”);</li>
-  <li>up to 80 characters you typed, only if you chose “Something else” and wrote something;</li>
-  <li>how many sheets and how many prints were in that export;</li>
+  <li>the answer you chose (for example “Frame or album”);</li>
+  <li>up to 80 characters you typed, only if you chose “Something else” and wrote something — please leave personal details out of it;</li>
+  <li>how many sheets and how many prints your layout had, including sheets that were not exported;</li>
   <li>whether you had bought Printfit Full;</li>
   <li>the app version, and your device's region setting (such as “US”), which is not your location.</li>
 </ul>
-<p>If you answered and later buy Printfit Full, Printfit sends one more record with the same kind of details, so we can see which uses people pay for. It does not ask again before sending that one.</p>
-<p>The record has no name, no email address, no advertising or device identifier, and no photo, file name or layout. We use it only to decide what to build next.</p>
-<p>If you close the question without answering, nothing is sent, then or later. Printfit collects nothing else: no usage statistics beyond the above, and no crash reporting of our own.</p>
+<p>If you had not bought Printfit Full when you answered, and a purchase you make in the app then succeeds straight away, Printfit sends one more record: the same answer, without anything you typed, and the sheets, prints, version and region at that moment. It lets us see which uses people pay for. Printfit does not ask again before sending it.</p>
+<p>Printfit adds no name, no email address, no advertising or device identifier, and no photo, file name or picture of your layout to these records. We use them only to decide what to build next.</p>
+<p>If you close the question without answering, no answer is sent, then or later.</p>
+<p><strong>Anonymous counts (from version 1.9)</strong></p>
+<p>The first time each of these happens while the counts are on, Printfit sends one record:</p>
+<ul>
+  <li>you use the first of your three free exports;</li>
+  <li>you use the last of your three free exports;</li>
+  <li>the offer to buy Printfit Full is shown because your layout has more than one sheet;</li>
+  <li>the offer to buy Printfit Full is shown because your free exports are used up;</li>
+  <li>you tap the button to buy Printfit Full;</li>
+  <li>the App Store could not give Printfit the price;</li>
+  <li>a purchase was cancelled;</li>
+  <li>a purchase is waiting for approval;</li>
+  <li>a purchase failed.</li>
+</ul>
+<p>Each record holds: which of those it was; whether the device is an iPhone, an iPad or a Mac; how many sheets and prints the layout had (zero if it happened in Printing help); the app version; your device's region setting (such as “US”), which is not your location; a note that you had not bought Printfit Full; and a random ID for the record itself, so that it is not saved twice if sending is retried (from this version the answer's record has one too). Like the answer, it is sent without a name, an email address, an advertising or device identifier, a photo, a file name or a picture of your layout. We use the counts only to see where people stop, so that we know what to fix.</p>
+<p>A completed purchase is never sent as a count. Each kind of record is sent at most once per installation, and none are sent once the App Store has told Printfit that you own Printfit Full. They are sent only by copies of Printfit first downloaded with version 1.9 or later.</p>
+<p>To turn them off, open Printing help and switch off <em>Anonymous counts</em>. No new counts are made after that, and anything still waiting on your device is discarded. A record already on its way at that moment may still arrive. The switch does not cover the question above: if you answered it, the one further record described there is still sent when you buy Printfit Full.</p>
+<p>Apart from the answer and the counts described on this page, Printfit sends us nothing by itself: no other usage statistics, and no crash reporting of our own.</p>
 
-<h2>Where the answer is kept</h2>
-<p>Answers are stored in Apple's CloudKit, in a database that belongs to Printfit. We run no server of our own. When CloudKit saves a record it attaches an identifier that Apple generates for your iCloud account in this one app. It does not show us your Apple Account, name or email address, and we do not use it. If your device is not signed in to iCloud, the answer cannot be saved; it waits on your device and Printfit tries again when it next opens.</p>
+<h2>Where the records are kept, and for how long</h2>
+<p>Answers and counts are stored in Apple's CloudKit, in a database that belongs to Printfit. We run no server of our own. When CloudKit saves a record it attaches an identifier that Apple generates for your iCloud account in this one app. Records saved from the same iCloud account carry the same identifier, and CloudKit also stamps each record with the time it was saved. The identifier does not show us your Apple Account, name or email address, and we do not use it to single anyone out. If your device is offline or not signed in to iCloud, the record cannot be saved; it waits on your device and Printfit tries again later.</p>
+<p>We keep answers and counts for as long as they help us decide what to improve; we have set no fixed date for deleting them.</p>
 
 <h2>Your photos</h2>
-<p>You pick photos through Apple's own photo picker, so Printfit only ever receives the images you select — it is not granted access to your library. The photos you import, and the layout you build, are stored on your device in the app's own storage. We never receive them.</p>
+<p>You add photos through Apple's own photo picker, or by choosing, dropping or sharing image and PDF files to Printfit. Either way Printfit only receives the items you pick — it is not granted access to your library. The photos and PDF files you import (a PDF is kept whole, even if you use only some of its pages), and the layout you build, are stored on your device in the app's own storage. We never receive them.</p>
 <p>Photos leave your device only when you choose to send them somewhere: when you share a PDF, open the system print dialog, or save a PDF to Files. Where it goes then is decided by you and by the service or printer you pick. Your device's own iCloud or backup settings also apply, as they do for any app.</p>
 
 <h2>Network use</h2>
-<p>Laying out photos and creating the PDF need no network connection and work offline. Printfit uses the network for two things: Apple's own StoreKit, to offer the in-app purchase and check whether you already own it, and Apple's CloudKit, to save your answer to the one question above if you gave one.</p>
+<p>Laying out photos and creating the PDF need no network connection and work offline. Printfit uses the network for two things: Apple's own StoreKit, to offer the in-app purchase, check or restore what you already own and read which version of Printfit you first downloaded; and Apple's CloudKit, to save your answer to the question above if you gave one, and the anonymous counts if they are on. Links to the App Store and to your mail app open only when you tap them.</p>
 
 <h2>Purchases</h2>
-<p>The one-time purchase <strong>Printfit Full</strong> is handled entirely by Apple through the App Store. We never see your name, payment details or Apple Account. Printfit only asks StoreKit on your device whether an unrevoked purchase exists, and unlocks accordingly. We keep no purchase records and run no server of our own. The only trace of a purchase we ever receive is the yes-or-no in the record described above, and only if you answered the question.</p>
+<p>The one-time purchase <strong>Printfit Full</strong> is handled entirely by Apple through the App Store. We never see your name, payment details or Apple Account. Printfit asks StoreKit on your device for the price and whether you own Printfit Full, and unlocks accordingly. We run no server of our own and receive no receipt. The only trace of a completed purchase that Printfit itself sends us comes from the question above, and only if you answered it: the yes-or-no in the answer record, and the one further record sent if you buy Printfit Full later. (An email you choose to send from Printing help also says whether you own it; see Contact.) The anonymous counts can show that the buy button was tapped, or that a purchase was cancelled, is waiting for approval or failed. No count is sent for a completed purchase.</p>
 
 <h2>Third parties</h2>
-<p>No advertising, analytics, attribution or tracking SDKs are included in the app. Answers to the question are stored with Apple (CloudKit) and are not shared with anyone else.</p>
+<p>No advertising, analytics, attribution or tracking SDKs are included in the app. Answers and counts are stored with Apple (CloudKit) and are not shared with anyone else.</p>
 
 <h2>Children</h2>
-<p>Printfit is rated 4+. It does not ask for age and treats everyone the same: nothing is sent unless the question above is answered.</p>
+<p>Printfit is rated 4+. It does not ask for age and treats everyone the same, as described on this page.</p>
 
 <h2>Your rights</h2>
-<p>We hold no account for you and cannot tell which answer is yours, so we cannot look one up from a name or email address. Deleting the app removes the photos and layout it stored on your device. Purchases can be restored through Apple at any time.</p>
+<p>We hold no account for you and cannot tell which answer or count is yours, so we cannot look one up from a name or email address. To stop new counts, use the switch in Printing help. On iPhone and iPad, deleting the app removes the photos and layout it stored on your device; on a Mac, the app's data folder may stay until you remove it. The number of free exports you have used stays in the device's keychain, so reinstalling does not reset it. Apart from the two counts above about your first and last free export, and an email you choose to send us, Printfit does not send that number anywhere. Purchases can be restored through Apple.</p>
 
 <h2>Changes</h2>
-<p>Version 1.6 added the question described above; this page was updated before it shipped. If a future version sends anything else off your device, this page will be updated before that version ships.</p>
+<p>Version 1.6 added the question described above, and version 1.9 the anonymous counts; this page was updated before each of them shipped. If a future version sends anything else off your device, this page will be updated before that version ships.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="mailto:xufei547@gmail.com">xufei547@gmail.com</a></p>
+<p>From version 1.9, Printing help has a row that opens a draft to this address in your own mail app. The draft lists the app version, your system version and device model, the paper, its orientation, margins and units in use, your region and language, whether you own Printfit Full, how many free exports you have used if you do not, and your printer calibration. Printfit does not send it. You can read it all and delete any of it first, and it reaches us only if you send it. We use what you send to answer you.</p>
 
 <footer>
   <a href="index.html">Printfit support</a> · Made by Fei Xu
