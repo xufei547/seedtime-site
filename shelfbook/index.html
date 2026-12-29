@@ -5,10 +5,118 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shelfbook — Grocery Price Book</title>
 <meta name="description" content="Shelfbook is a grocery price book for iPhone. Point at a shelf tag, confirm the price, and see how it compares per ounce with every price you've seen. Support and help.">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/shelfbook/">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/shelfbook/">
 <meta property="og:title" content="Shelfbook — Grocery Price Book">
 <meta property="og:description" content="Is it really a good price? Your own history will tell you.">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="style.css">
+<style>
+  .get{display:inline-block;background:var(--ink);color:var(--ground);text-decoration:none;font-weight:600;padding:10px 18px;border-radius:10px}
+  .facts th{text-align:left;vertical-align:top;font-weight:600;width:30%;padding:9px 12px 9px 0;border-bottom:.5px solid var(--rule)}
+  .facts td:first-child{font-variant:normal;text-transform:none;letter-spacing:normal;width:auto;font-weight:400}
+  .facts td{font-variant:normal}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://xufei547.github.io/seedtime-site/shelfbook/#app",
+   "url": "https://xufei547.github.io/seedtime-site/shelfbook/",
+   "image": "https://xufei547.github.io/seedtime-site/shelfbook/icon.png",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "name": "Fei Xu"
+   },
+   "name": "Shelfbook",
+   "alternateName": "Shelfbook — Grocery Price Book",
+   "description": "Shelfbook is a grocery price book for iPhone. Point it at a shelf tag, confirm the price, and it shows how the unit price compares with every price you have recorded for that item.",
+   "applicationCategory": "ShoppingApplication",
+   "operatingSystem": "iOS 17 or later",
+   "installUrl": "https://apps.apple.com/app/id6815674377",
+   "sameAs": "https://apps.apple.com/app/id6815674377",
+   "featureList": [
+    "Reads the shelf price, size and unit price from a photo of the tag",
+    "Compares unit prices across stores and package sizes",
+    "Shopping list with the cheapest store for each item",
+    "Works without a signal",
+    "CSV export"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Shelfbook (free version)",
+     "price": "0",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Shelfbook Full (one-time in-app purchase)",
+     "price": "6.99",
+     "priceCurrency": "USD"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://xufei547.github.io/seedtime-site/shelfbook/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "It read the wrong price. What do I do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the photo caught more than one tag, choose the right one under Not this tag?. Otherwise tap the price and type it. That's why every shelf price needs your tap before it's saved: tags come in many layouts, and a wrong number that saves itself is worse than an empty one."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why doesn't it compare two items?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Unit prices only compare when Shelfbook knows the size and the unit can be converted — ounces to pounds, fluid ounces to gallons. If a record has no size, the item says so instead of comparing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does the free version include?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Up to 25 items and 2 stores, with unlimited tag checks, the price list, the shopping list, price history, iCloud sync and CSV export. Shelfbook Full is a one-time purchase ($6.99 in the US) that unlocks unlimited items and stores, good and stock-up prices, insights (what's due for a low, what shrank, fake sales, monthly savings), tag thumbnails and CSV import. It is not a subscription. If you stop at the free limit, everything you've recorded stays readable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I bought Full but it's locked on another device",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open Settings, tap View Full & restore, then Restore purchase, signed in with the same Apple Account you bought it with."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do my prices get to my other devices?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Through your own iCloud. Turn on iCloud for Shelfbook in your iPhone's settings and use the same Apple Account on each device. Shelfbook has no servers and no accounts of its own."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I take my data with me?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. In Settings, Export CSV writes every record to a CSV file you can open in any spreadsheet. Export has been free since version 1.0.3. Importing a CSV file needs Full."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -23,6 +131,31 @@
 
 <p class="lead">Is $3.79 a good price for oats? The tag won't tell you. Your own history will.</p>
 <p>Shelfbook is the grocery price book you've always meant to keep. Point your iPhone at a shelf tag, confirm the price with one tap, and Shelfbook tells you how it compares — per ounce, against every price you've seen for it, at every store you shop.</p>
+<p><a class="get" href="https://apps.apple.com/app/id6815674377">Get Shelfbook on the App Store</a></p>
+<p>Need help? Go to <a href="#questions">Questions</a> or <a href="#contact">Contact</a>.</p>
+
+<h2>At a glance</h2>
+<table class="facts">
+  <tr><th>Price</th><td>Free to download. Shelfbook Full is a one-time purchase, $6.99 in the US. No subscription.</td></tr>
+  <tr><th>Free version</th><td>Up to 25 items and 2 stores, unlimited tag checks, price list, shopping list, price history, iCloud sync and CSV export</td></tr>
+  <tr><th>Shelfbook Full</th><td>Unlimited items and stores, good and stock-up prices, insights, tag thumbnails and CSV import</td></tr>
+  <tr><th>Works on</th><td>iPhone with iOS 17 or later</td></tr>
+  <tr><th>Unit prices</th><td>Reads tags priced by weight, volume or each, in US or metric units, and converts within weight or within volume so different package sizes compare</td></tr>
+  <tr><th>Region</th><td>Made for US shelf tags. The currency symbol can be $, £ or €.</td></tr>
+  <tr><th>Offline</th><td>Tags are read and prices saved on your iPhone, without a signal</td></tr>
+  <tr><th>Privacy</th><td>No account, no ads and no analytics. Prices sync only through your own iCloud.</td></tr>
+  <tr><th>Language</th><td>English</td></tr>
+</table>
+
+<h2>Who Shelfbook is for</h2>
+<p>It's for people who shop at more than one store and want to know whether a price is low, going by what they've seen before.</p>
+<p>It isn't the right choice if:</p>
+<ul>
+  <li>You want an app that looks up store prices for you. Shelfbook only knows the prices you record.</li>
+  <li>You want to share one price list with someone who uses a different Apple Account.</li>
+  <li>You want to scan barcodes or receipts. Shelfbook reads the shelf tag.</li>
+  <li>You use Android. Shelfbook is for iPhone only.</li>
+</ul>
 
 <h2>Checking a tag</h2>
 <ol>
@@ -41,7 +174,7 @@
   <tr><td class="warn">▲ over best</td><td>How far this is above the best price you've seen.</td></tr>
 </table>
 
-<h2>Questions people ask</h2>
+<h2 id="questions">Questions people ask</h2>
 
 <h3>It read the wrong price. What do I do?</h3>
 <p>If the photo caught more than one tag, choose the right one under <em>Not this tag?</em>. Otherwise tap the price and type it. That's why every shelf price needs your tap before it's saved: tags come in many layouts, and a wrong number that saves itself is worse than an empty one.</p>
@@ -50,23 +183,24 @@
 <p>Unit prices only compare when Shelfbook knows the size and the unit can be converted — ounces to pounds, fluid ounces to gallons. If a record has no size, the item says so instead of comparing.</p>
 
 <h3>What does the free version include?</h3>
-<p>Up to 25 items and 2 stores, with unlimited tag checks, the price list, the shopping list, price history and iCloud sync. <strong>Shelfbook Full</strong> is a one-time purchase that unlocks unlimited items and stores, good and stock-up prices, insights (what's due for a low, what shrank, fake sales, monthly savings), tag thumbnails and CSV import and export. It is not a subscription. If you stop at the free limit, everything you've recorded stays readable.</p>
+<p>Up to 25 items and 2 stores, with unlimited tag checks, the price list, the shopping list, price history, iCloud sync and CSV export. <strong>Shelfbook Full</strong> is a one-time purchase ($6.99 in the US) that unlocks unlimited items and stores, good and stock-up prices, insights (what's due for a low, what shrank, fake sales, monthly savings), tag thumbnails and CSV import. It is not a subscription. If you stop at the free limit, everything you've recorded stays readable.</p>
 
 <h3>I bought Full but it's locked on another device</h3>
-<p>Open <em>Settings → Full</em> and tap <strong>Restore purchase</strong>, signed in with the same Apple Account you bought it with.</p>
+<p>Open <em>Settings</em>, tap <strong>View Full &amp; restore</strong>, then <strong>Restore purchase</strong>, signed in with the same Apple Account you bought it with.</p>
 
 <h3>How do my prices get to my other devices?</h3>
 <p>Through your own iCloud. Turn on iCloud for Shelfbook in your iPhone's settings and use the same Apple Account on each device. Shelfbook has no servers and no accounts of its own.</p>
 
 <h3>Can I take my data with me?</h3>
-<p>Yes. With Full, <em>Settings → CSV import and export</em> writes every record to a CSV file you can open in any spreadsheet, and reads it back.</p>
+<p>Yes. In <em>Settings</em>, <strong>Export CSV</strong> writes every record to a CSV file you can open in any spreadsheet. Export has been free since version 1.0.3. Importing a CSV file needs Full.</p>
 
-<h2>Contact</h2>
+<h2 id="contact">Contact</h2>
 <p>Email <a href="mailto:xufei547@gmail.com">xufei547@gmail.com</a>. It helps to include your iOS version and what you were checking. If a tag was read wrong, a photo of that tag is the most useful thing you can send.</p>
 
 <footer>
   <a href="privacy.html">Privacy Policy</a> · <a href="../">Other apps</a><br>
-  Shelfbook is made by Fei Xu. Tag reading runs on your iPhone.
+  Shelfbook is made by Fei Xu. Tag reading runs on your iPhone.<br>
+  Page updated 2026-12-30
 </footer>
 
 </body>
