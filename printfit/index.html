@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Printfit — Print photos at real size</title>
 <meta name="description" content="Printfit lays your photos out at an exact finished size on A4, Letter or photo paper and exports a PDF that prints true to size. Support and help.">
+<link rel="canonical" href="https://xufei547.github.io/seedtime-site/printfit/">
+<meta property="og:url" content="https://xufei547.github.io/seedtime-site/printfit/">
 <meta property="og:title" content="Printfit — Print photos at real size">
 <meta property="og:description" content="Type the size you want. Printfit puts exactly that size on paper.">
 <meta property="og:image" content="https://xufei547.github.io/seedtime-site/printfit/og.jpg">
@@ -46,8 +48,196 @@
   ol, ul { padding-left: 1.2em; }
   li { margin: 0.35em 0; }
   code { background: var(--fill); padding: 1px 6px; border-radius: 5px; font-size: 0.9em; }
+  .facts { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 16px; overflow: hidden; }
+  .facts th, .facts td { text-align: left; vertical-align: top; padding: 10px 16px; border-bottom: 1px solid var(--fill); }
+  .facts th { width: 30%; font-weight: 600; } .facts tr:last-child > * { border-bottom: 0; }
   footer { margin-top: 64px; font-size: 0.85rem; color: var(--ink3); }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://xufei547.github.io/seedtime-site/printfit/#app",
+   "url": "https://xufei547.github.io/seedtime-site/printfit/",
+   "image": "https://xufei547.github.io/seedtime-site/printfit/icon.png",
+   "inLanguage": [
+    "en",
+    "fr",
+    "de",
+    "ja",
+    "es"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "Fei Xu"
+   },
+   "name": "Printfit",
+   "alternateName": "Printfit: Print Photos to Size",
+   "description": "Printfit lays photos out at an exact finished size on A4, Letter or photo paper and exports a PDF that prints true to size. Several photos, each with its own size, can share one sheet.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "iOS 17 or later, iPadOS 17 or later, macOS 14 or later",
+   "installUrl": "https://apps.apple.com/app/id6814191486",
+   "sameAs": "https://apps.apple.com/app/id6814191486",
+   "screenshot": [
+    "https://xufei547.github.io/seedtime-site/printfit/shot-size.jpg",
+    "https://xufei547.github.io/seedtime-site/printfit/shot-sheet.jpg",
+    "https://xufei547.github.io/seedtime-site/printfit/shot-ruler.jpg"
+   ],
+   "featureList": [
+    "Print a photo at an exact size in inches, cm or mm",
+    "Several photos and sizes on one sheet",
+    "Cut marks",
+    "PDF pages at 100%, split across sheets when larger than the paper",
+    "Posters across several sheets",
+    "Free test ruler and printer calibration",
+    "Mirror prints for iron-on transfers"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Printfit (free version)",
+     "price": "0",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Printfit Full (one-time in-app purchase)",
+     "price": "7.99",
+     "priceCurrency": "USD"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://xufei547.github.io/seedtime-site/printfit/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I print a photo at its actual size from my iPhone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add the photo, type the width and height you want (for example 10 × 15 cm or 4 × 6 in), and export the PDF. Print that PDF at 100% on the paper you chose, and the photo comes out at the size you typed. The Photos app and most print dialogs scale a picture to the paper; Printfit keeps the dimensions fixed inside the PDF so they don't."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I print a 4 × 6 photo on A4 or Letter paper?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Choose A4 or US Letter as the paper, pick the 4 × 6 in preset, and Printfit places it on the sheet with cut marks. Two 4 × 6 prints fit on one A4 or Letter sheet. Cut along the marks after printing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I print a 2 × 2 inch passport photo or a 35 × 45 mm ID photo at home?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pick the 2 × 2 in or 35 × 45 mm preset, use Fill and drag the photo to frame the head, and set copies to as many as you need. Printfit fills the sheet with that size, on photo paper or plain paper. The size will be right; the background, head size and expression rules are the issuing authority's, so check them before you submit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I put several photos on one sheet so I don't waste photo paper?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add up to 50 photos, give each its own size and number of copies, and Printfit fits as many as it can on each sheet, turning prints sideways when that fits more. Wallet prints, ID photos, stickers and labels can share one page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I print a picture in exact centimetres or millimetres?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Type the size as numbers in cm, mm or inches. There is nothing to drag or eyeball, and the print measures what you typed, as long as the printer prints at 100%. Print the free test ruler once to check your printer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I print wallet-size photos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the 2 × 3 in preset (or 2.5 × 3.5 in) and set the number of copies. Eight 2 × 3 prints fit on one A4 or Letter sheet."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I use Printfit with my printer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Printfit never connects to a printer and needs no setup for one. It makes a PDF, and you print it the way you always do: AirPrint from your iPhone or iPad, or save the PDF to Files and print it from a Mac or PC. Any printer that prints a PDF at 100% works, including inkjets, lasers and photo printers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I scale a drawing, pattern or label to a precise size?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Save the image to Photos or Files, add it in Printfit, type the finished width and height, and export. Printfit is for photos, but it treats any image the same way, so sewing patterns, templates, labels and craft pieces print at the size you typed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Fill or Fit — which one?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fill covers the whole frame and crops whatever doesn't fit. Drag the photo on the sheet to choose which part stays. Fit keeps the entire photo inside the frame, so you get white space when the photo and the frame have different proportions — the visible picture is then smaller than the size you typed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does the free version include?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can build your whole layout, use every size and every paper, and print the test ruler, all for free. New downloads come with 3 free PDF exports, with no watermark. When a layout needs more than one sheet, a free export contains the first sheet. Printfit Full removes the limit and unlocks every sheet with one purchase. It is not a subscription. If you installed Printfit before version 1.6, nothing changes for you: the first sheet of every layout stays free, as often as you like."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I bought Printfit Full but it is locked on my other device",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open Printing help from the ? button and tap Restore Purchases, signed in with the same Apple Account you bought it with. Once the free exports are used up, Restore purchase is also on the Review & Export screen, under the unlock button."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the passport and ID sizes for an official photo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Printfit gives you the correct dimensions only. It does not check the background, your head size or position, or anything else the issuing authority requires. Check their rules before you submit a photo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does it say my photo may look soft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That reading is the effective resolution at the size you chose. Below roughly 200 DPI a print starts to look soft up close. Enlarging a low-resolution photo cannot bring back detail that the camera never captured."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I print without margins?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can set margins to 0 mm, but borderless printing depends on your printer, and many printers crop the edges in borderless mode. If an exact size matters more than filling the paper, keep a margin and use larger paper."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the limits?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Up to 50 photos and 300 prints in total per project."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -68,6 +258,32 @@
 </div>
 
 <p><a href="https://apps.apple.com/app/id6814191486"><strong>Printfit on the App Store</strong></a>. Free to download.</p>
+<p>Need help? See <a href="#measure">Getting a print that measures right</a>, <a href="#questions">Questions</a> or <a href="#contact">Contact</a>.</p>
+
+<h2>At a glance</h2>
+<table class="facts">
+  <tr><th>Price</th><td>Free to download. Printfit Full is a one-time purchase, $7.99 in the US. No subscription.</td></tr>
+  <tr><th>Free version</th><td>The whole layout, every size and paper, the test ruler, and 3 PDF exports without a watermark. A free export has the first sheet, so a one-sheet layout exports in full. If you installed Printfit before version 1.6, first-sheet exports stay free without a limit.</td></tr>
+  <tr><th>Printfit Full</th><td>Unlimited exports with every sheet. One purchase covers iPhone, iPad and Mac on the same Apple Account, and Family Sharing is supported.</td></tr>
+  <tr><th>Works on</th><td>iPhone and iPad with iOS or iPadOS 17 or later, and Mac with macOS 14 or later</td></tr>
+  <tr><th>Sizes</th><td>Any width and height, typed in inches, cm or mm. Presets include 4 × 6, 5 × 7, 2 × 3 and 2 × 2 in, and 35 × 45 mm.</td></tr>
+  <tr><th>Paper</th><td>A3, A4, A5, US Letter, US Legal, photo paper in 4 × 6, 5 × 7 and 8 × 10 in, or a custom size from 50 to 500 mm. In Japan also L, KG, 2L and Hagaki.</td></tr>
+  <tr><th>On one sheet</th><td>Up to 50 photos per project, each with its own size and number of copies</td></tr>
+  <tr><th>Also prints</th><td>PDF pages at 100%, and one photo as a poster across several sheets. Anything longer than one sheet needs Printfit Full to export in full; a free export has the first sheet.</td></tr>
+  <tr><th>Offline</th><td>Layout and PDF export don’t need an internet connection</td></tr>
+  <tr><th>Printers</th><td>Any printer that can print a PDF at 100%. Printfit makes the PDF and doesn’t connect to the printer.</td></tr>
+  <tr><th>Privacy</th><td>Layout and PDF are made on your device, and your photos stay on it. No account, no ads, no tracking. Apart from a few anonymous counts, which you can turn off in Printing help, and one optional question, nothing is sent. See the <a href="privacy.html">privacy policy</a>.</td></tr>
+  <tr><th>Languages</th><td>English, French, German, Japanese and Spanish</td></tr>
+</table>
+
+<h2>Who Printfit is for</h2>
+<p>It’s for printing a photo, picture or pattern at a size you can measure, or for fitting several sizes on one sheet to save photo paper.</p>
+<p>It isn’t the right choice if:</p>
+<ul>
+  <li>You want to retouch photos or change their background. Printfit sizes, crops and arranges them.</li>
+  <li>You need an app that checks a passport photo against the official rules. Printfit gets the dimensions right and nothing more.</li>
+  <li>You’re printing address labels from your Contacts. <a href="../labelfit/">Labelfit</a> does that.</li>
+</ul>
 
 <h2>Guides</h2>
 <ul>
@@ -122,7 +338,7 @@
   <li><a href="print-5x7-and-wallets-on-one-sheet/">How to print a 5 x 7 and wallet photos together on one sheet</a></li>
 </ul>
 
-<h2>Getting a print that measures right</h2>
+<h2 id="measure">Getting a print that measures right</h2>
 <ol>
   <li><strong>Print the test ruler first.</strong> On the Review &amp; Export screen, tap <em>Print a test ruler first</em>. Print that one page and measure it with a real ruler. The test ruler is always free.</li>
   <li><strong>Use the same paper everywhere.</strong> Pick your paper in Printfit and pick the same paper in the printer dialog.</li>
@@ -160,7 +376,7 @@
 <h3>Scale a drawing, pattern or label to a precise size?</h3>
 <p>Save the image to Photos or Files, add it in Printfit, type the finished width and height, and export. Printfit is for photos, but it treats any image the same way, so sewing patterns, templates, labels and craft pieces print at the size you typed.</p>
 
-<h2>Questions people ask</h2>
+<h2 id="questions">Questions people ask</h2>
 
 <h3>Fill or Fit — which one?</h3>
 <p><strong>Fill</strong> covers the whole frame and crops whatever doesn't fit. Drag the photo on the sheet to choose which part stays. <strong>Fit</strong> keeps the entire photo inside the frame, so you get white space when the photo and the frame have different proportions — the visible picture is then smaller than the size you typed.</p>
@@ -182,17 +398,18 @@
 <p>You can set margins to 0 mm, but borderless printing depends on your printer, and many printers crop the edges in borderless mode. If an exact size matters more than filling the paper, keep a margin and use larger paper.</p>
 
 <h3>What are the limits?</h3>
-<p>Up to 50 photos, up to 20 copies of each, and 300 prints in total per project.</p>
+<p>Up to 50 photos and 300 prints in total per project.</p>
 
 <h2>Printing address labels?</h2>
 <p>Printfit is for photos and pictures at an exact size. For address labels on standard label sheets, from your Contacts, there is a separate app: <a href="https://apps.apple.com/app/id6833096342">Labelfit</a>. It has a test page that lines the print up with your printer. <a href="../labelfit/">More about Labelfit</a>.</p>
 
-<h2>Contact</h2>
+<h2 id="contact">Contact</h2>
 <p>Email <a href="mailto:xufei547@gmail.com">xufei547@gmail.com</a>. It helps if you include your iOS version, the paper size you chose, and the print settings you used. Please don't send private photos — a description is enough.</p>
 
 <footer>
   <a href="privacy.html">Privacy Policy</a> · <a href="../">Other apps</a><br>
-  Printfit is made by Fei Xu. Photo layout and PDF export run on your device.
+  Printfit is made by Fei Xu. Photo layout and PDF export run on your device.<br>
+  Page updated 2026-12-30
 </footer>
 
 </body>
