@@ -1,0 +1,158 @@
+/* Burstline's pages. The four phase colors, the ink and the timeline strip are the app's own (docs/设计方案_v1.md):
+   work #FF7A4D, rest #55D3DC, warm-up #FFC83D, cool-down #B4A7FF. Dark ink on each of them is 7:1 or better.
+   No web fonts and nothing from another host: headings use the condensed heavy face that Apple devices ship. */
+:root {
+  --ink: #111216; --ink2: #5a5d67; --ground: #f2f2f6; --card: #ffffff; --line: #dfe0e6;
+  --work: #ff7a4d; --rest: #55d3dc; --prepare: #ffc83d; --cool: #b4a7ff;
+  --on: #111216;                 /* text on the four colors, in light and in dark */
+  --trough: #111216; --bezel: #111216;
+  --display: "Avenir Next Condensed", "DIN Condensed", "Roboto Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #f4f4f6; --ink2: #a4a7b1; --ground: #0c0d10; --card: #191a1f; --line: #2d2f37; --trough: #000000; --bezel: #34363e; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.6 var(--text); }
+main { max-width: 920px; margin: 0 auto; padding: 20px 24px 72px; }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--work); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 3px; }
+a:focus-visible { outline: 3px solid var(--rest); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { text-wrap: balance; }
+h2 { margin: 76px 0 0; font: 800 clamp(30px, 4.6vw, 40px)/1.04 var(--display); }
+h3 { margin: 0 0 8px; font: 700 20px/1.25 var(--text); letter-spacing: -0.01em; }
+
+/* Top bar */
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 4px 0 36px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; font: 800 25px/1 var(--display); letter-spacing: 0.01em; }
+.brand img { display: block; width: 40px; height: 40px; border-radius: 10px; }
+.toplinks { display: flex; gap: 22px; font-size: 15px; font-weight: 600; }
+
+/* Hero: the pitch, the run screen, and the whole workout as one strip */
+/* Wide: headline and text on the left, the phone on the right, the strip across the bottom.
+   Narrow: headline, strip, text, phone, so the strip is on the first screen. */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) 256px; grid-template-areas: "head shot" "store shot" "body shot" "line line"; gap: 0 52px; }
+.hero h1 { grid-area: head; align-self: end; margin: 0; font: 800 clamp(44px, 7.6vw, 74px)/0.95 var(--display); letter-spacing: -0.005em; }
+.hero .pitch { grid-area: body; align-self: start; }
+.hero .shot.phone { grid-area: shot; align-self: center; }
+.eyebrow { display: block; margin-bottom: 18px; font: 700 13px/1.35 var(--text); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink2); }
+.intro { max-width: 34em; }
+.intro p { margin: 12px 0 0; }
+.intro p:first-child { margin-top: 24px; font-size: 19px; line-height: 1.5; }
+.store { margin: 26px 0 0; }
+.hero .store { grid-area: store; }
+.store p { margin: 0; }
+.store .terms { margin-top: 10px; font-size: 14px; font-weight: 500; color: var(--ink2); }
+.store.last { margin-top: 48px; }
+.soon { display: inline-block; padding: 10px 18px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); font-size: 15px; font-weight: 600; }
+.badge { display: inline-block; padding: 14px 26px; border-radius: 999px; background: var(--work); color: var(--on); text-decoration: none; font-weight: 700; }
+.badge:hover { filter: brightness(1.06); }
+
+.shot { display: block; width: 100%; height: auto; }
+.shot.phone { border: 7px solid var(--bezel); border-radius: 42px; background: var(--bezel); }
+.shot.wide { border: 7px solid var(--bezel); border-radius: 34px; background: var(--bezel); }
+.shot.crop { border-radius: 26px; }
+
+.timeline { grid-area: line; margin: 40px 0 0; }
+.strip { display: flex; gap: 3px; height: 56px; padding: 9px; border-radius: 19px; background: var(--trough); }
+.b { display: block; flex-basis: 0; min-width: 2px; border-radius: 5px; }
+.b.prepare { background: var(--prepare); } .b.work { background: var(--work); }
+.b.rest { background: var(--rest); } .b.cool { background: var(--cool); }
+.timeline figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; margin-top: 12px; font-size: 14px; font-weight: 500; color: var(--ink2); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.legend i { width: 12px; min-width: 12px; height: 12px; border-radius: 4px; }
+@media (prefers-color-scheme: dark) { .strip { box-shadow: 0 0 0 1px var(--line); } }
+
+/* Jump links, shaped like the app's preset chips */
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 48px; }
+.jump a { padding: 9px 16px; border-radius: 999px; background: var(--card); text-decoration: none; font-size: 15px; font-weight: 600; }
+.jump a:hover { background: var(--ink); color: var(--ground); }
+
+/* How it works */
+.feature { display: grid; grid-template-columns: minmax(0, 1fr) 232px; gap: 44px; align-items: center; margin-top: 20px; padding: 36px 40px; border-radius: 28px; background: var(--card); }
+.feature.flip { grid-template-columns: 232px minmax(0, 1fr); }
+.feature.flip .shot, .feature.wide .shot { order: -1; }
+.feature.wide, .feature.text-only { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+.feature h3 { margin: 0 0 10px; font: 800 31px/1.04 var(--display); letter-spacing: 0; }
+.feature p { margin: 0; max-width: 36em; }
+.tag { display: inline-block; margin-bottom: 14px; padding: 7px 10px; border-radius: 8px; color: var(--on); font: 700 12px/1 var(--text); letter-spacing: 0.1em; text-transform: uppercase; }
+.tag.free { background: var(--rest); } .tag.paid { background: var(--work); }
+
+/* Free and paid: each card opens with a short bar in its color, like the values on the quick timer */
+.plans { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+.plan { padding: 30px 32px 22px; border-radius: 28px; background: var(--card); }
+.plan::before { content: ""; display: block; width: 52px; height: 9px; margin-bottom: 18px; border-radius: 5px; }
+.plan.free::before { background: var(--rest); } .plan.paid::before { background: var(--work); }
+.plan h3 { margin: 0; font: 800 31px/1.04 var(--display); letter-spacing: 0; }
+.plan ul, .limits { margin: 14px 0 0; padding: 0; list-style: none; }
+.plan li, .limits li { padding: 11px 0; border-top: 1px solid var(--line); }
+.plan li:first-child { border-top: 0; }
+.note { max-width: 44em; margin: 22px 0 0; padding: 2px 0 2px 16px; border-left: 4px solid var(--prepare); color: var(--ink2); }
+
+/* Formats */
+.table { margin-top: 20px; }
+table { width: 100%; border-collapse: separate; border-spacing: 0; overflow: hidden; border-radius: 28px; background: var(--card); font-size: 16px; line-height: 1.45; font-variant-numeric: tabular-nums; }
+th, td { padding: 15px 20px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+thead th { font: 700 12px/1.3 var(--text); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink2); }
+tbody th { width: 24%; font-weight: 700; }
+tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+
+/* Limits, questions, sources */
+.limits { margin-top: 20px; padding: 10px 32px; border-radius: 28px; background: var(--card); }
+.limits li { padding: 15px 0; }
+.limits li:first-child { border-top: 0; }
+.qa { padding: 24px 0; border-top: 1px solid var(--line); }
+#faq h2 { margin-bottom: 20px; }
+.qa h3 { margin: 0 0 6px; }
+.qa p { max-width: 44em; margin: 0; }
+.sources { margin: 20px 0 0; padding-left: 20px; font-size: 14px; color: var(--ink2); }
+.sources li { margin: 8px 0; }
+footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink2); }
+footer p { margin: 4px 0; }
+
+/* Support and privacy */
+main.doc { max-width: 720px; }
+main.doc h1 { margin: 0; font: 800 clamp(40px, 7vw, 56px)/0.98 var(--display); }
+main.doc .lead { margin: 10px 0 0; color: var(--ink2); }
+main.doc h2 { margin-top: 52px; font-size: 32px; }
+main.doc h3 { margin: 30px 0 6px; }
+main.doc p { margin: 12px 0 0; }
+main.doc ul { margin: 12px 0 0; padding-left: 22px; }
+main.doc li { margin: 6px 0; }
+main.doc .card { margin-top: 20px; padding: 24px 28px; border-radius: 24px; background: var(--card); }
+main.doc .card h3 { margin-top: 0; }
+main.doc .note { margin-top: 18px; }
+
+@media (max-width: 760px) {
+  main { padding: 16px 18px 56px; }
+  .top { padding-bottom: 28px; }
+  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "store" "line" "body" "shot"; }
+  .hero .shot.phone { max-width: 270px; margin: 36px auto 0; }
+  .timeline { margin-top: 24px; }
+  .intro p:first-child { margin-top: 26px; }
+  .strip { gap: 2px; height: 44px; padding: 7px; border-radius: 15px; }
+  .b { border-radius: 3px; }
+  h2 { margin-top: 60px; }
+  .feature, .feature.flip { grid-template-columns: minmax(0, 1fr); gap: 26px; padding: 28px 24px; }
+  .feature.flip .shot { order: 0; }
+  .feature .shot.phone, .feature .shot.crop { max-width: 250px; margin: 0 auto; }
+  .feature .shot.wide { border-width: 5px; border-radius: 22px; }
+  .plans { grid-template-columns: 1fr; }
+  .plan { padding: 26px 24px 16px; }
+  .limits { padding: 8px 24px; }
+  thead { display: none; }
+  table, tbody, tr, th, td { display: block; width: 100%; }
+  table { overflow: visible; border-radius: 0; background: none; }
+  tr { margin-bottom: 12px; overflow: hidden; border-radius: 22px; background: var(--card); }
+  tbody th { width: auto; padding-bottom: 6px; border-bottom: 0; font-size: 18px; }
+  td { padding-top: 8px; border-bottom: 0; }
+  td::before { content: attr(data-label); display: block; margin-bottom: 2px; font: 700 11px/1.3 var(--text); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink2); }
+  tbody tr:last-child { margin-bottom: 0; }
+}
+
+/* Two-column tables have no column name to repeat on a phone */
+td[data-label=""]::before { display: none; }
+h3.sub { margin: 40px 0 0; }
+main.doc .langs { margin: 8px 0 0; font-size: 14px; color: var(--ink2); }

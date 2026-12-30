@@ -1,0 +1,82 @@
+# Burstline
+
+> Burstline is an interval timer for iPhone and Apple Watch, made for HIIT, Tabata, EMOM, circuits, boxing rounds, run/walk intervals and stretching. It draws your whole workout as one timeline: one block per interval, sized by its length, so you can see what is coming and how far along you are. During a workout the whole screen takes the color of the current interval, the countdown is large enough to read from across the room, and a voice says the name of each interval over your music. The quick timer is free, with no ads and no account. Building and saving your own workouts is free to try for 7 days, then a one-time purchase (US$9.99 in the United States). There is no subscription.
+
+Burstline times the workout you bring: it has no exercise library, no videos and no coaching, and every interval is timed (none waits for a tap). The quick timer and its presets are free for good, with no ads and no account. Building, saving and starting custom workouts is a one-time purchase after a 7-day trial that never turns into a charge; there is no subscription. The app collects no data. iPhone with iOS 18 or later, Apple Watch with watchOS 11 or later. The interface and the voice are in English, German, French and Spanish.
+
+## Pages
+
+- [Burstline, English](https://xufei547.github.io/seedtime-site/burstline/): Burstline is an interval timer for iPhone and Apple Watch that draws your whole workout as one timeline. Free quick timer, no ads, no account. Custom workouts: 7-day trial, then a one-time purchase. No subscription.
+- [Burstline, Deutsch](https://xufei547.github.io/seedtime-site/burstline/de/): Burstline ist ein Intervall-Timer für iPhone und Apple Watch, der dein ganzes Training als Zeitleiste zeigt. Schnell-Timer kostenlos, ohne Werbung und Konto. Eigene Trainings: 7 Tage testen, dann Einmalkauf. Kein Abo.
+- [Burstline, Français](https://xufei547.github.io/seedtime-site/burstline/fr/): Burstline est un minuteur d’intervalles pour iPhone et Apple Watch qui dessine toute la séance sur une frise. Minuteur rapide gratuit, sans pub ni compte. Séances personnalisées : 7 jours d’essai, puis achat unique.
+- [Burstline, Español](https://xufei547.github.io/seedtime-site/burstline/es/): Burstline es un temporizador de intervalos para iPhone y Apple Watch que dibuja todo el entrenamiento en una línea de tiempo. Temporizador rápido gratis. Entrenamientos personalizados: 7 días de prueba y pago único.
+- [Support, English](https://xufei547.github.io/seedtime-site/burstline/support/): Help for Burstline, the interval timer for iPhone and Apple Watch: the quick timer, your own workouts, sounds, iCloud, Apple Watch, the trial and the unlock, and how to reach the developer.
+- [Privacy Policy, English](https://xufei547.github.io/seedtime-site/burstline/privacy/): Burstline collects no data: no account, no analytics, no ads. Workouts stay on your iPhone and in your own iCloud. On Apple Watch, sessions can be saved to the Health app if you want.
+- [Hilfe, Deutsch](https://xufei547.github.io/seedtime-site/burstline/de/support/): Hilfe zu Burstline, dem Intervall-Timer für iPhone und Apple Watch: Schnell-Timer, eigene Trainings, Klänge, iCloud, Apple Watch, Testphase und Einmalkauf, und wie du den Entwickler erreichst.
+- [Datenschutzerklärung, Deutsch](https://xufei547.github.io/seedtime-site/burstline/de/privacy/): Burstline erhebt keine Daten: kein Konto, keine Analyse, keine Werbung. Trainings bleiben auf deinem iPhone und in deiner eigenen iCloud. Auf der Apple Watch können Einheiten auf Wunsch in Health gesichert werden.
+- [Assistance, Français](https://xufei547.github.io/seedtime-site/burstline/fr/support/): Aide pour Burstline, le minuteur d’intervalles pour iPhone et Apple Watch : minuteur rapide, séances personnalisées, sons, iCloud, Apple Watch, essai et achat, et comment joindre le développeur.
+- [Politique de confidentialité, Français](https://xufei547.github.io/seedtime-site/burstline/fr/privacy/): Burstline ne collecte aucune donnée : ni compte, ni mesure d’audience, ni publicité. Vos séances restent sur votre iPhone et dans votre propre iCloud. Sur Apple Watch, elles peuvent être enregistrées dans Santé.
+- [Ayuda, Español](https://xufei547.github.io/seedtime-site/burstline/es/support/): Ayuda para Burstline, el temporizador de intervalos para iPhone y Apple Watch: temporizador rápido, entrenamientos personalizados, sonidos, iCloud, Apple Watch, prueba y compra, y cómo escribir al desarrollador.
+- [Política de privacidad, Español](https://xufei547.github.io/seedtime-site/burstline/es/privacy/): Burstline no recopila datos: sin cuenta, sin analíticas, sin anuncios. Tus entrenamientos se quedan en tu iPhone y en tu propio iCloud. En el Apple Watch, las sesiones pueden guardarse en Salud si quieres.
+
+## At a glance
+
+- What it is: An interval timer app for workouts: HIIT, Tabata, EMOM, circuits, boxing rounds, run/walk and stretching
+- Runs on: iPhone with iOS 18 or later and Apple Watch with watchOS 11 or later. No iPad layout and no Mac version
+- Price: Free to download. The quick timer and its presets are free for good
+- Paid part: Custom workouts: a 7-day trial, then one purchase of US$9.99 in the United States (prices vary by country). No subscription
+- Ads and account: No ads, no account, no prompts to rate the app
+- Data collected: None. The App Store privacy label is Data Not Collected
+- Presets: Tabata 20/10 × 8 · 30/30 × 10 · 45/15 × 10 · EMOM 10 × 1:00 · Run/Walk 1:00/1:30 × 8 · Boxing 3 × 3:00 with 1:00 of rest
+- Interval length: 1 second to 99:59
+- Rounds and repeats: 1 to 99
+- Cues on iPhone: A tone at the start of each interval, a 3-2-1 countdown, a halfway cue in work intervals of 30 seconds or more, a voice that says the name of the interval, and a finish sound
+- Sound sets: Beep, Bell and Chime, with a volume of their own
+- Taps on Apple Watch: Work starts, rest starts, halfway, 10 seconds left, last 3 seconds, workout ends. Each can be switched off
+- Lock Screen: Live Activity on the Lock Screen and in the Dynamic Island. The timeline is drawn block by block for up to 200 intervals, and as one bar beyond that
+- Health: On Apple Watch, a session can be saved to the Health app as a High Intensity Interval Training workout once the timer has run for at least 1 minute; paused and skipped time does not count
+- Sync: Between your iPhones through your own iCloud, and from the iPhone to your Apple Watch
+- Languages: English, German, French and Spanish, for the interface and the voice
+
+## Interval formats and how to set them
+
+- Tabata: 20 seconds of work, 10 seconds of rest, 8 rounds: 4 minutes. In Burstline: Tabata preset. With 5 seconds to get ready, 4:05 in all.
+- 30/30 and 45/15: 30 seconds of work and 30 of rest, or 45 of work and 15 of rest. In Burstline: 30 / 30 and 45 / 15 presets, 10 rounds each: 10 minutes.
+- EMOM (every minute on the minute): A new set starts at the top of each minute; what is left of the minute is your rest. In Burstline: EMOM preset: 10 rounds of 1:00 with no separate rest. Change the rounds for a longer or shorter session.
+- AMRAP (as many rounds as possible): One fixed block of time, for example 12 minutes. In Burstline: Quick timer with work at the full length, rest at 0:00 and 1 round.
+- Boxing rounds: 3-minute rounds with 1 minute of rest between them. In Burstline: Boxing preset: 3:00 and 1:00, 3 rounds. The sample workout Boxing 6 Rounds has six.
+- 7-minute circuit: 12 exercises of 30 seconds with 10 seconds to change between them: 7 minutes 50 seconds. In Burstline: Sample workout 7-Minute Circuit, with every exercise named.
+- Run/walk: Running and walking in turn, for example 1 minute of running and 1 minute 30 seconds of walking. In Burstline: Run / Walk preset: 1:00 and 1:30, 8 rounds. The sample workout adds 5 minutes of walking before and after: 30 minutes.
+- Stretch and hold: Holds of 30 seconds with 5 seconds to change sides. In Burstline: Sample workout Stretch & Hold: seven 30-second holds and a final minute, 5:05 in all, with every hold named.
+
+## What Burstline does not do
+
+- It times the workout you bring. There is no exercise library, no videos and no coaching.
+- Every interval is timed. There are no intervals that wait for a tap, such as “10 reps, then continue”.
+- No history, streaks or statistics in the app. On Apple Watch a session can be saved to the Health app.
+- The iPhone and the watch each run their own timer; one does not mirror the other. The watch shows no heart rate during a workout, and workouts are edited, and the unlock is bought, on the iPhone.
+- Vibrations on iPhone need the screen on. With the screen locked, use sound, or the taps on Apple Watch.
+- When the trial has ended and nothing is unlocked, saved workouts can be viewed and shared, not edited or started.
+- iPhone with iOS 18 or later, Apple Watch with watchOS 11 or later. There is no iPad layout and no Mac version. The app is in English, German, French and Spanish; pasting a plan as text works in English only.
+
+## Questions answered on the page
+
+- What is an interval timer? A timer that runs a sequence of work and rest periods by itself and tells you when to switch, so you do not restart a countdown by hand for every interval. Burstline adds a picture of the whole sequence: a timeline with one block per interval, sized by its length.
+- Is Burstline free? The quick timer is free for good, with no ads and no account: set work, rest and rounds, or pick a preset, and press Start. All three sound sets, the voice, landscape, the Lock Screen and the Dynamic Island are part of it, and so is the quick timer on Apple Watch.
+- What does the paid part cost, and is it a subscription? There is no subscription. Building, saving and starting your own workouts, iCloud sync and your workouts on Apple Watch are unlocked by one purchase (US$9.99 in the United States; prices vary by country). It is bought on the iPhone and shared with your family through Family Sharing.
+- How does the 7-day trial work? It starts when you choose to start it, not when you install the app, and it asks for no payment. It never turns into a charge. When it ends, your workouts are still there: you can view and share them, and unlock whenever you like to edit and start them again.
+- How is Burstline different from the timer that comes with my phone? A countdown times one length and rings once. An interval timer runs a whole sequence of work and rest by itself and cues every change. Burstline also shows that sequence as a timeline, turns the whole screen the color of the current interval, says the name of each interval aloud and, on Apple Watch, taps your wrist differently for work and for rest.
+- How do I set a Tabata timer? Tap the Tabata preset on the quick timer: 20 seconds of work, 10 seconds of rest, 8 rounds, which is 4 minutes plus a few seconds to get ready. The format comes from a 1996 study led by Izumi Tabata, in which athletes did seven to eight exhausting 20-second bouts on an exercise bike with 10 seconds of rest between them.
+- How do I set an EMOM timer? Tap the EMOM preset: 10 rounds of one minute with no separate rest, and a cue at the top of every minute. Change the rounds for a longer or shorter session, or change the work time to 1:30 or 2:00 for every 90 seconds or every 2 minutes.
+- How do I time an AMRAP? Set the quick timer to one round, with work at the full length, for example 12:00, and rest at 0:00. You get a cue at halfway, a 3-2-1 countdown at the end and the finish sound.
+- Does the timer keep running when my iPhone is locked? Yes. It keeps going when the screen is locked or you switch to another app. With sound on, the cues still play, and the Lock Screen and the Dynamic Island show the current interval, its time left and the timeline. On vibrate or silent they show the time left in the whole workout; open the app to see the interval.
+- Will it stop my music or podcast? No. Cues play over whatever you are listening to. With Lower music switched on, your music dips for a moment at each cue. It is never paused.
+- Can I change how loud the cues are? Yes. Settings has a volume for the cues and the voice. It makes them quieter without touching your music; they cannot be louder than the phone's own volume. Cues play even when the Ring/Silent setting is on silent.
+- Can I train without sound? Yes. On the run screen you can switch between sound, vibrate and silent. Vibrations on iPhone need the screen on, and the color of the screen still changes with every interval. On Apple Watch the start of work, the start of rest, the last three seconds and the finish each have their own tap on the wrist.
+- Does Burstline work on Apple Watch without the iPhone? Yes. The watch app runs by itself: start the quick timer or one of your workouts on the watch and leave the phone in your bag. Workouts are built on the iPhone and appear on the watch, and the unlock is bought on the iPhone.
+- Do my workouts sync between my devices? Yes, while custom workouts are on trial or unlocked. They sync between your iPhones through your own iCloud account, and from the iPhone to your Apple Watch by themselves. Settings on the iPhone shows when they last synced and has a Sync now button for the watch. When a trial ends without an unlock, iCloud sync pauses, except that a workout you delete on the iPhone is still removed from iCloud too.
+- Can I use it for boxing, running or stretching? Yes. An interval is a length of time with a name. There is a boxing preset (3-minute rounds, 1 minute of rest) and a run/walk preset, and in your own workouts you can name each interval, so the voice says “Round 4” or “Hamstring, left” when it starts.
+- Can I share a workout? Yes. A workout can be sent as a small file that opens in Burstline on another iPhone, and Export all saves every workout in one file as a backup. Adding a shared workout needs the trial or the unlock.
+- Does it keep a history, or show heart rate or calories? No. The app keeps no history and no statistics, and the watch shows no heart rate. On Apple Watch a session can be saved to the Health app as a workout, if you allow it and the timer ran for at least a minute; paused and skipped time does not count. What Apple Watch measures during a workout is kept by Health, not by Burstline.
+- Does Burstline collect any data? No. There is no account, no analytics and no advertising, and the app contains no third-party code. Workouts stay on your iPhone and your Apple Watch and, if you use iCloud, in your own iCloud account. The privacy policy has the details.
+- Which devices and languages does it support? iPhone with iOS 18 or later and Apple Watch with watchOS 11 or later. There is no iPad layout and no Mac version. The interface and the voice are in English, German, French and Spanish.
